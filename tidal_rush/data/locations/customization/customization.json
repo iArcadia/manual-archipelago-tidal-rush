@@ -1,4 +1,4 @@
 ﻿[
-    {"name": "Unlock all characters", "category": ["Character"], "requires": "|Nyx Unlocked| AND |Buck Unlocked| AND  |JDJ Unlocked| AND |Gell-E Unlocked|"},
-    {"name": "Unlock all vehicles", "category": ["Vehicle"], "requires": "|Comet Unlocked| AND |Nautilus Unlocked|"}
+    {"name": "Unlock all characters", "category": ["Customization", "Character"], "requires": "|Nyx Unlocked| AND |Buck Unlocked| AND  |JDJ Unlocked| AND |Gell-E Unlocked|"},
+    {"name": "Unlock all vehicles", "category": ["Customization", "Vehicle"], "requires": "|Comet Unlocked| AND |Nautilus Unlocked|"}
 ]

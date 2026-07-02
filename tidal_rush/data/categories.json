@@ -44,6 +44,7 @@
     "Campaign Trophy": {"yaml_option": ["campaign","campaign_trophy"]},
     "Jeweled Trophy": {"yaml_option": ["jeweled_trophy"]},
 
+    "Customization": {},
     "Character": {"yaml_option": ["characters_unlock"]},
     "Vehicle": {"yaml_option": ["vehicles_unlock"]},
 
