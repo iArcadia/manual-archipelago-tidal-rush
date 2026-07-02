@@ -4420,20 +4420,6 @@
                 "Beta Track"
             ],
             "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(TT,2000,5,true,false)}"
-        },
-        {
-            "name": "Unlock all characters",
-            "category": [
-                "Character"
-            ],
-            "requires": "|Nyx Unlocked| AND |Buck Unlocked| AND  |JDJ Unlocked| AND |Gell-E Unlocked|"
-        },
-        {
-            "name": "Unlock all vehicles",
-            "category": [
-                "Vehicle"
-            ],
-            "requires": "|Comet Unlocked| AND |Nautilus Unlocked|"
         }
     ]
 }
