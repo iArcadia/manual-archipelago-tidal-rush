@@ -40,6 +40,7 @@
     "Endurance License": {},
     "Starting Endurance License": {"hidden": true},
     "Misc License": {},
+    "Campaign Reward": {"yaml_option": ["campaign"]},
     "Campaign Trophy": {"yaml_option": ["campaign","campaign_trophy"]},
     "Jeweled Trophy": {"yaml_option": ["jeweled_trophy"]},
 

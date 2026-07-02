@@ -70,6 +70,11 @@
         {"name": "1500cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
         {"name": "2000cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
 
+        {"name": "Driving Basics Guide", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+        {"name": "Drifting Guide", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+        {"name": "Stunt Driving Guide", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+        {"name": "Wooden Shard", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+        {"name": "Black Croc Scale", "category": ["Campaign", "Campaign Reward"], "progression":  true},
         {"name": "Campaign Demo Trophy", "category": ["Trophy", "Campaign", "Campaign Trophy"], "progression": true},
 
         {"name": "Ruby Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},

@@ -4422,52 +4422,6 @@
             "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(TT,2000,5,true,false)}"
         },
         {
-            "name": "Tutorial 1: The Basics",
-            "category": [
-                "Campaign"
-            ],
-            "requires": "|Campaign Unlocked|"
-        },
-        {
-            "name": "Tutorial 2: Drifting",
-            "category": [
-                "Campaign"
-            ],
-            "requires": "|Campaign Unlocked|"
-        },
-        {
-            "name": "Tutorial 3: Stunts",
-            "category": [
-                "Campaign"
-            ],
-            "requires": "|Campaign Unlocked|"
-        },
-        {
-            "name": "Beaver Blockade",
-            "category": [
-                "Campaign"
-            ],
-            "requires": "|Campaign Unlocked|"
-        },
-        {
-            "name": "Croc Commotion!",
-            "category": [
-                "Campaign"
-            ],
-            "requires": "|Campaign Unlocked|"
-        },
-        {
-            "name": "Beat all campaign missions",
-            "category": [
-                "Campaign",
-                "Campaign Trophy"
-            ],
-            "place_item": [
-                "Campaign Demo Trophy"
-            ],
-            "requires": "|Campaign Unlocked|"
-        },
-        {
             "name": "Unlock all characters",
             "category": [
                 "Character"
