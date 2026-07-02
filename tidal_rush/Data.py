@@ -2,7 +2,7 @@ import logging
 from typing import Any
 
 from .DataValidation import DataValidation, ValidationError
-from .Helpers import load_data_file as helpers_load_data_file
+from .Helpers import load_data_file as helpers_load_data_file, load_data_files_in_directory
 
 from .hooks.Data import \
     after_load_game_file, \
@@ -24,23 +24,35 @@ def convert_to_list(data, property_name: str) -> list:
 class ManualFile:
     filename: str
     data_type: dict|list
+    subdirectory_name: str | None
+    data_key: str
 
-    def __init__(self, filename, data_type):
+    def __init__(self, filename, data_type, subdirectory_name=None, data_key="data"):
         self.filename = filename
         self.data_type = data_type
+        self.subdirectory_name = subdirectory_name
+        self.data_key = data_key
 
     def load(self):
         contents = helpers_load_data_file(self.filename)
 
         if not contents and type(contents) != self.data_type:
-            return self.data_type()
+            contents = self.data_type()
+
+        if self.subdirectory_name:
+            extra = load_data_files_in_directory(self.subdirectory_name)
+
+            if type(contents) == dict:
+                contents.setdefault(self.data_key, []).extend(extra)
+            elif type(contents) == list:
+                contents.extend(extra)
 
         return contents
 
 
 game_table: dict[str, Any] = ManualFile('game.json', dict).load() #dict
-item_table: list[dict[str, Any]] = convert_to_list(ManualFile('items.json', list).load(), 'data') #list
-location_table: list[dict[str, Any]] = convert_to_list(ManualFile('locations.json', list).load(), 'data') #list
+item_table: list[dict[str, Any]] = convert_to_list(ManualFile('items.json', list, 'items').load(), 'data') #list
+location_table: list[dict[str, Any]] = convert_to_list(ManualFile('locations.json', list, 'locations').load(), 'data') #list
 event_table: list[dict[str, Any]] = convert_to_list(ManualFile('events.json', list).load(), 'data') #list
 region_table: dict[str, Any] = ManualFile('regions.json', dict).load() #dict
 category_table: dict[str, Any] = ManualFile('categories.json', dict).load() #dict

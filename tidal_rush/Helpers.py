@@ -3,6 +3,8 @@ import csv
 import pkgutil
 import json
 import re
+import importlib.resources as resources
+import logging
 
 from BaseClasses import MultiWorld, Item, ItemClassification
 from enum import IntEnum
@@ -10,7 +12,6 @@ from typing import Optional, List, Union, get_args, get_origin, Any
 from types import GenericAlias
 from worlds.AutoWorld import World
 from .hooks.Helpers import before_is_category_enabled, before_is_item_enabled, before_is_location_enabled, before_is_event_enabled
-
 
 # blatantly copied from the minecraft ap world because why not
 def load_data_file(*args) -> dict:
@@ -22,6 +23,42 @@ def load_data_file(*args) -> dict:
         filedata = []
 
     return filedata
+
+def load_data_files_in_directory(directory: str) -> list:
+    merged = []
+
+    try:
+        root = resources.files(__package__) / "data" / directory
+    except Exception as e:
+        logging.error(f"Unable to access data/{directory}: {e}")
+        return merged
+
+    if not root.exists() or not any(root.iterdir()):
+        return merged
+
+    # loop through all subdirectories of the given dir
+    # and return all json files, including the ones
+    # at the root of the given dir
+    def iter_json_files(current):
+        for entry in current.iterdir():
+            if entry.is_file() and entry.name.endswith(".json"):
+                yield entry
+            elif entry.is_dir():
+                yield from iter_json_files(entry)
+
+    for file in iter_json_files(root):
+        try:
+            contents = json.loads(file.read_text("utf-8"))
+
+            if type(contents) == list:
+                merged.extend(contents)
+            else:
+                logging.error(f"{file}: expected a JSON list")
+
+        except Exception as e:
+            logging.error(f"Failed to load {file}: {e}")
+
+    return merged
 
 def load_data_csv(*args) -> list[dict]:
     fname = "/".join(["data", *args])
