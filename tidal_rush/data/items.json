@@ -10,6 +10,7 @@
         {"name": "Timberfall Peak Location Map", "category": ["Track Location Map", "Track"], "progression": true},
         {"name": "Foundry Frenzy Location Map", "category": ["Track Location Map", "Track"], "progression": true},
         {"name": "Caldera Crush Location Map", "category": ["Track Location Map", "Track"], "progression": true},
+        {"name": "Boost Buoy Bay Location Map", "category": ["Track Location Map", "Track", "Beta Track"], "progression": true},
 
         {"name": "Race License", "category": ["Mode License", "Starting Mode License", "Race"], "progression": true},
         {"name": "Grand Prix License", "category": ["Mode License", "Grand Prix"], "progression": true},

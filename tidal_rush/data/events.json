@@ -22,8 +22,9 @@
         {"name": "Shatterstone Caverns Unlocked", "category": ["Track"], "requires": "|Shatterstone System Unlocked| AND |Shatterstone Caverns Location Map|"},
         {"name": "Mangrove Marsh Unlocked", "category": ["Track"], "requires": "|Shatterstone System Unlocked| AND |Mangrove Marsh Location Map|"},
         {"name": "Timberfall Peak Unlocked", "category": ["Track"], "requires": "|Shatterstone System Unlocked| AND |Timberfall Peak Location Map|"},
+        {"name": "Boost Buoy Bay Unlocked", "category": ["Track", "Beta Track"], "requires": "|Shatterstone System Unlocked| AND |Boost Buoy Bay Location Map|"},
         {"name": "Shatterstone System Fully Unlocked", "category": ["Track"], "requires": "|Shatterstone Caverns Unlocked| AND |Mangrove Marsh Unlocked| AND |Timberfall Peak Unlocked|"},
-        
+
         {"name": "Unknown System Unlocked", "category": ["Track"], "requires": "|Unknown System Galactic Coordinates|"},
         {"name": "Foundry Frenzy Unlocked", "category": ["Track"], "requires": "|Unknown System Unlocked| AND |Foundry Frenzy Location Map|"},
         {"name": "Caldera Crush Unlocked", "category": ["Track"], "requires": "|Unknown System Unlocked| AND |Caldera Crush Location Map|"},
