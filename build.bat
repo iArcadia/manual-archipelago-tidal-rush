@@ -40,5 +40,4 @@ rename "%ZIP%" "%DIR%.apworld"
 
 echo Done.
 echo Output: %OUTPUT%
-pause
 endlocal
