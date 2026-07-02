@@ -1,4 +1,13 @@
-﻿[
-    {"name": "Unlock all characters", "category": ["Customization", "Character"], "requires": "|Nyx Unlocked| AND |Buck Unlocked| AND  |JDJ Unlocked| AND |Gell-E Unlocked|"},
-    {"name": "Unlock all vehicles", "category": ["Customization", "Vehicle"], "requires": "|Comet Unlocked| AND |Nautilus Unlocked|"}
+[
+    {"name": "Win any race with Nyx", "category": ["Customization", "Character"], "requires": "|Nyx Unlocked|"},
+    {"name": "Win any race with Buck", "category": ["Customization", "Character"], "requires": "|Buck Unlocked|"},
+    {"name": "Win any race with JDJ", "category": ["Customization", "Character"], "requires": "|JDJ Unlocked|"},
+    {"name": "Win any race with Gell-E", "category": ["Customization", "Character"], "requires": "|Gell-E Unlocked|"},
+    {"name": "Unlock all characters", "category": ["Customization", "Character"], "requires": "|All Characters Unlocked|"},
+    
+    {"name": "Win any race with the Comet", "category": ["Customization", "Vehicle"], "requires": "|Comet Unlocked|"},
+    {"name": "Win any race with the Nautilus", "category": ["Customization", "Vehicle"], "requires": "|Nautilus Unlocked|"},
+    {"name": "Unlock all vehicles", "category": ["Customization", "Vehicle"], "requires": "|All Vehicles Unlocked|"},
+    
+    {"name": "Unlock all customization items", "category": ["Customization", "Character", "Vehicle"], "requires": "|All Characters Unlocked| AND |All Vehicles Unlocked|"}
 ]
