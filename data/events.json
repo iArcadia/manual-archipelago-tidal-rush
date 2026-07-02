@@ -1,0 +1,41 @@
+{
+    "$schema:": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
+    
+    "data": [
+        {"name": "Race Unlocked", "category": ["Race"], "requires": "|Race License|"},
+        {"name": "GP Unlocked", "category": ["Grand Prix"], "requires": "|Grand Prix License|"},
+        {"name": "TT Unlocked", "category": ["Time Trial"], "requires": "|Time Trial License|"},
+        
+        {"name": "500cc Unlocked", "category": ["500cc"], "requires": "|500cc Speed License|"},
+        {"name": "1000cc Unlocked", "category": ["1000cc"], "requires": "|1000cc Speed License|"},
+        {"name": "1500cc Unlocked", "category": ["1500cc"], "requires": "|1500cc Speed License|"},
+        {"name": "2000cc Unlocked", "category": ["2000cc"], "requires": "|2000cc Speed License|"},
+        
+        {"name": "1L Unlocked", "category": ["1-Lap"], "requires": "|1-Lap Endurance License|"},
+        {"name": "3L Unlocked", "category": ["3-Laps"], "requires": "|3-Laps Endurance License|"},
+        {"name": "5L Unlocked", "category": ["5-Laps"], "requires": "|5-Laps Endurance License|"},
+        
+        {"name": "Mirror Unlocked", "category": ["Mirror Mode"], "requires": "|Mirrored License|"},
+        {"name": "Boost-Only Unlocked", "category": ["Boost-Only Mode"], "requires": "|Boosted License|"},
+        
+        {"name": "Shatterstone System Unlocked", "category": ["Track"], "requires": "|Shatterstone System Galactic Coordinates|"},
+        {"name": "Shatterstone Caverns Unlocked", "category": ["Track"], "requires": "|Shatterstone System Unlocked| AND |Shatterstone Caverns Location Map|"},
+        {"name": "Mangrove Marsh Unlocked", "category": ["Track"], "requires": "|Shatterstone System Unlocked| AND |Mangrove Marsh Location Map|"},
+        {"name": "Timberfall Peak Unlocked", "category": ["Track"], "requires": "|Shatterstone System Unlocked| AND |Timberfall Peak Location Map|"},
+        {"name": "Shatterstone System Fully Unlocked", "category": ["Track"], "requires": "|Shatterstone Caverns Unlocked| AND |Mangrove Marsh Unlocked| AND |Timberfall Peak Unlocked|"},
+        
+        {"name": "Unknown System Unlocked", "category": ["Track"], "requires": "|Unknown System Galactic Coordinates|"},
+        {"name": "Foundry Frenzy Unlocked", "category": ["Track"], "requires": "|Unknown System Unlocked| AND |Foundry Frenzy Location Map|"},
+        {"name": "Caldera Crush Unlocked", "category": ["Track"], "requires": "|Unknown System Unlocked| AND |Caldera Crush Location Map|"},
+        
+        {"name": "Campaign Unlocked", "category": ["Campaign"], "requires": "|Campaign Planetary System Galactic Coordinates|"},
+        
+        {"name": "Nyx Unlocked", "category": ["Character"], "requires": "|Tiger Plush (Nyx)|"},
+        {"name": "Buck Unlocked", "category": ["Character"], "requires": "|Rabbit Plush (Buck)|"},
+        {"name": "JDJ Unlocked", "category": ["Character"], "requires": "|Octopus Plush (JDJ)|"},
+        {"name": "Gell-E Unlocked", "category": ["Character"], "requires": "|Axolotl Plush (Gell-E)|"},
+        
+        {"name": "Comet Unlocked", "category": ["Vehicle"], "requires": "|Comet Figurine|"},
+        {"name": "Nautilus Unlocked", "category": ["Vehicle"], "requires": "|Nautilus Figurine|"}
+    ]
+}

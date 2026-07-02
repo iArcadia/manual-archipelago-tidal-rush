@@ -1,0 +1,50 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+
+    "Grand Prix": {"yaml_option": ["grand_prix"]},
+    "Planetary System": {"hidden": true},
+    "Track": {"hidden": true},
+    "Beta Track": {"hidden": true, "yaml_option": ["beta_tracks"]},
+
+    "Race": {"yaml_option": ["race_mode"]},
+    "Time Trial": {"yaml_option": ["time_trial"]},
+    "Campaign": {"yaml_option": ["campaign"]},
+
+    "500cc": {"hidden": true,"yaml_option": ["speed_500cc"]},
+    "1000cc": {"hidden": true,"yaml_option": ["speed_1000cc"]},
+    "1500cc": {"hidden": true, "yaml_option":  ["speed_1500cc"]},
+    "2000cc": {"hidden": true,"yaml_option": ["speed_2000cc"]},
+
+    "1-Lap": {"hidden": true,"yaml_option": ["endurance_1_lap"]},
+    "3-Laps": {"hidden": true,"yaml_option": ["endurance_3_laps"]},
+    "5-Laps": {"hidden": true,"yaml_option": ["endurance_5_laps"]},
+
+    "Mirror Mode": {"hidden": true,"yaml_option": ["mirror_mode"]},
+    "Boost-Only Mode": {"hidden": true,"yaml_option": ["boost_only_mode"]},
+
+    "Combined Grand Prix": {"hidden": true, "yaml_option": ["combined_grand_prix"]},
+    "Combined Race": {"hidden": true, "yaml_option": ["combined_race"]},
+    "Combined Time Trial": {"hidden": true, "yaml_option": ["combined_time_trial"]},
+
+    "Challenge": {},
+
+    "Trophy": {},
+    "Grand Prix Qualification Ticket": {"yaml_option": ["grand_prix"]},
+    "Grand Prix Trophy": {"yaml_option": ["grand_prix","grand_prix_trophy"]},
+    "Planetary System Galactic Coordinates": {},
+    "Track Location Map": {},
+    "Mode License": {},
+    "Starting Mode License": {"hidden": true},
+    "Speed License": {},
+    "Starting Speed License": {"hidden": true},
+    "Endurance License": {},
+    "Starting Endurance License": {"hidden": true},
+    "Misc License": {},
+    "Campaign Trophy": {"yaml_option": ["campaign","campaign_trophy"]},
+    "Jeweled Trophy": {"yaml_option": ["jeweled_trophy"]},
+
+    "Character": {"yaml_option": ["characters_unlock"]},
+    "Vehicle": {"yaml_option": ["vehicles_unlock"]},
+
+    "Victory": {}
+}

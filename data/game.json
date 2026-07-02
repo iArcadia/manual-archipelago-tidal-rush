@@ -1,0 +1,29 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+    "game": "Tidal Rush",
+    "creator": "Arca",
+    "filler_item_name": "Shell Coin",
+    "death_link": true,
+    "starting_items": [
+        {"item_categories": ["Starting Mode License"], "random": 1},
+        {"item_categories": ["Starting Speed License"], "random": 1},
+        {"item_categories": ["Starting Endurance License"], "random": 1},
+
+        {"item_categories": ["Planetary System Galactic Coordinates"], "random": 1},
+
+        {
+            "if_previous_item": "Shatterstone System Galactic Coordinates",
+            "items": ["Shatterstone Caverns Location Map", "Mangrove Marsh Location Map", "Timberfall Peak Location Map"],
+            "random": 1
+        },
+
+        {
+            "if_previous_item": "Unknown System Galactic Coordinates",
+            "items": ["Foundry Frenzy Location Map", "Caldera Crush Location Map"],
+            "random": 1
+        },
+
+        {"item_categories": ["Character"], "random": 1},
+        {"item_categories": ["Vehicle"], "random": 1}
+    ]
+}

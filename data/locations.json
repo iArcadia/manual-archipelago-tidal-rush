@@ -1,0 +1,3839 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "data": [
+        {
+            "name": "500cc 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,3,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,3,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,3,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,3,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,3,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,3,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,3,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,3,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,5,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,5,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,5,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,5,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "Mirror Mode",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,5,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "Mirror Mode",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,5,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "Mirror Mode",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,5,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "Mirror Mode",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,5,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "3-Laps",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "500cc 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,3,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "3-Laps",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1000cc 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,3,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "3-Laps",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1500cc 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,3,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "3-Laps",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "2000cc 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,3,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "500cc Mirrored 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,3,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1000cc Mirrored 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,3,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1500cc Mirrored 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,3,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "2000cc Mirrored 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,3,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "500cc 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,5,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1000cc 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,5,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "5-Laps",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1500cc 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,5,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "2000cc 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,5,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "Mirror Mode",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "500cc Mirrored 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,5,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "Mirror Mode",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1000cc Mirrored 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,5,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "Mirror Mode",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1500cc Mirrored 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,5,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "Mirror Mode",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "2000cc Mirrored 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,5,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Boosted 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Boosted 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Boosted 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "3-Laps",
+                "Boost-Only Mode"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Boosted 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Mirrored Boosted 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Mirrored Boosted 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Mirrored Boosted 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Mirrored Boosted 3-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Boosted 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Boosted 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Boosted 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Boosted 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Mirrored Boosted 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Mirrored Boosted 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Mirrored Boosted 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Mirrored Boosted 5-Laps Meteor Grand Prix",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "5-Laps",
+                "Combined Grand Prix"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Boosted 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "500cc Boosted 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Boosted 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1000cc Boosted 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Boosted 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1500cc Boosted 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Boosted 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "2000cc Boosted 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "500cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1000cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1500cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "2000cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Boosted 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "500cc Boosted 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Boosted 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1000cc Boosted 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Boosted 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1500cc Boosted 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Boosted 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "2000cc Boosted 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "500cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "500cc",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "500cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1000cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1000cc",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1000cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "1500cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "1500cc",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "1500cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,1500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "2000cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy",
+            "category": [
+                "Grand Prix",
+                "2000cc",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "5-Laps",
+                "Combined Grand Prix",
+                "Grand Prix Trophy"
+            ],
+            "place_item": [
+                "2000cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy"
+            ],
+            "requires": "{areModesAllUnlocked(GP,2000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+        },
+        {
+            "name": "Tidal Rush Champion!",
+            "category": [
+                "Victory"
+            ],
+            "requires": "{hasEnoughTrophiesForVictory()} AND {hasAllTypesOfTrophies()}",
+            "victory": true
+        },
+        {
+            "name": "500cc 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,500,3,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,500,3,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,500,3,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,500,3,true,true)}"
+        },
+        {
+            "name": "500cc 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,500,5,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,500,5,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,500,5,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,500,5,true,true)}"
+        },
+        {
+            "name": "1000cc 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,true)}"
+        },
+        {
+            "name": "1000cc 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,true)}"
+        },
+        {
+            "name": "1500cc 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Boost-Only Mode"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,true)}"
+        },
+        {
+            "name": "1500cc 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,true)}"
+        },
+        {
+            "name": "2000cc 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 3-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,true)}"
+        },
+        {
+            "name": "2000cc 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 5-Laps Race: Shatterstone Caverns",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,true)}"
+        },
+        {
+            "name": "500cc 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,500,3,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,500,3,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,500,3,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,500,3,true,true)}"
+        },
+        {
+            "name": "500cc 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,500,5,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,500,5,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,500,5,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,500,5,true,true)}"
+        },
+        {
+            "name": "1000cc 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,true)}"
+        },
+        {
+            "name": "1000cc 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,true)}"
+        },
+        {
+            "name": "1500cc 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Boost-Only Mode"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,true)}"
+        },
+        {
+            "name": "1500cc 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,true)}"
+        },
+        {
+            "name": "2000cc 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 3-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,true)}"
+        },
+        {
+            "name": "2000cc 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 5-Laps Race: Mangrove Marsh",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,true)}"
+        },
+        {
+            "name": "500cc 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,500,3,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,500,3,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,500,3,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,500,3,true,true)}"
+        },
+        {
+            "name": "500cc 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,500,5,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,500,5,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,500,5,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,500,5,true,true)}"
+        },
+        {
+            "name": "1000cc 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,true)}"
+        },
+        {
+            "name": "1000cc 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,true)}"
+        },
+        {
+            "name": "1500cc 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Boost-Only Mode"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,true)}"
+        },
+        {
+            "name": "1500cc 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,true)}"
+        },
+        {
+            "name": "2000cc 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 3-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,true)}"
+        },
+        {
+            "name": "2000cc 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 5-Laps Race: Timberfall Peak",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,true)}"
+        },
+        {
+            "name": "500cc Best Lap TT: Shatterstone Caverns (1:00.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,500,1,false)}"
+        },
+        {
+            "name": "500cc Best Lap TT: Mangrove Marsh (0:50.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,500,1,false)}"
+        },
+        {
+            "name": "500cc Best Lap TT: Timberfall Peak (1:10.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,500,1,false)}"
+        },
+        {
+            "name": "1000cc Best Lap TT: Shatterstone Caverns (0:55.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1000,1,false)}"
+        },
+        {
+            "name": "1000cc Best Lap TT: Mangrove Marsh (0:45.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1000,1,false)}"
+        },
+        {
+            "name": "1000cc Best Lap TT: Timberfall Peak (1:05.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1000,1,false)}"
+        },
+        {
+            "name": "1500cc Best Lap TT: Shatterstone Caverns (0:50.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1500,1,false)}"
+        },
+        {
+            "name": "1500cc Best Lap TT: Mangrove Marsh (0:40.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1500,1,false)}"
+        },
+        {
+            "name": "1500cc Best Lap TT: Timberfall Peak (1:00.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1500,1,false)}"
+        },
+        {
+            "name": "2000cc Best Lap TT: Shatterstone Caverns (0:45.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,2000,1,false)}"
+        },
+        {
+            "name": "2000cc Best Lap TT: Mangrove Marsh (0:35.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,2000,1,false)}"
+        },
+        {
+            "name": "2000cc Best Lap TT: Timberfall Peak (0:55.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,2000,1,false)}"
+        },
+        {
+            "name": "500cc Mirrored Best Lap TT: Shatterstone Caverns (1:05.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,500,1,true)}"
+        },
+        {
+            "name": "500cc Mirrored Best Lap TT: Mangrove Marsh (0:55.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,500,1,true)}"
+        },
+        {
+            "name": "500cc Mirrored Best Lap TT: Timberfall Peak (1:15.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,500,1,true)}"
+        },
+        {
+            "name": "1000cc Mirrored Best Lap TT: Shatterstone Caverns (1:00.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1000,1,true)}"
+        },
+        {
+            "name": "1000cc Mirrored Best Lap TT: Mangrove Marsh (0:50.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1000,1,true)}"
+        },
+        {
+            "name": "1000cc Mirrored Best Lap TT: Timberfall Peak (1:10.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1000,1,true)}"
+        },
+        {
+            "name": "1500cc Mirrored Best Lap TT: Shatterstone Caverns (0:55.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1500,1,true)}"
+        },
+        {
+            "name": "1500cc Mirrored Best Lap TT: Mangrove Marsh (0:45.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1500,1,true)}"
+        },
+        {
+            "name": "1500cc Mirrored Best Lap TT: Timberfall Peak (1:05.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1500,1,true)}"
+        },
+        {
+            "name": "2000cc Mirrored Best Lap TT: Shatterstone Caverns (0:50.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,2000,1,true)}"
+        },
+        {
+            "name": "2000cc Mirrored Best Lap TT: Mangrove Marsh (0:40.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,2000,1,true)}"
+        },
+        {
+            "name": "2000cc Mirrored Best Lap TT: Timberfall Peak (1:00.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,2000,1,true)}"
+        },
+        {
+            "name": "500cc 3-Laps TT: Shatterstone Caverns (3:00.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,500,3,false)}"
+        },
+        {
+            "name": "500cc 3-Laps TT: Mangrove Marsh (2:30.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,500,3,false)}"
+        },
+        {
+            "name": "500cc 3-Laps TT: Timberfall Peak (3:30.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,500,3,false)}"
+        },
+        {
+            "name": "1000cc 3-Laps TT: Shatterstone Caverns (2:45.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1000,3,false)}"
+        },
+        {
+            "name": "1000cc 3-Laps TT: Mangrove Marsh (2:15.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1000,3,false)}"
+        },
+        {
+            "name": "1000cc 3-Laps TT: Timberfall Peak (3:15.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1000,3,false)}"
+        },
+        {
+            "name": "1500cc 3-Laps TT: Shatterstone Caverns (2:30.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1500,3,false)}"
+        },
+        {
+            "name": "1500cc 3-Laps TT: Mangrove Marsh (2:00.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1500,3,false)}"
+        },
+        {
+            "name": "1500cc 3-Laps TT: Timberfall Peak (3:00.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1500,3,false)}"
+        },
+        {
+            "name": "2000cc 3-Laps TT: Shatterstone Caverns (2:15.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,2000,3,false)}"
+        },
+        {
+            "name": "2000cc 3-Laps TT: Mangrove Marsh (1:45.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,2000,3,false)}"
+        },
+        {
+            "name": "2000cc 3-Laps TT: Timberfall Peak (2:45.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,2000,3,false)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps TT: Shatterstone Caverns (3:10.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,500,3,true)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps TT: Mangrove Marsh (2:40.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,500,3,true)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps TT: Timberfall Peak (3:40.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,500,3,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps TT: Shatterstone Caverns (2:55.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1000,3,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps TT: Mangrove Marsh (2:25.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1000,3,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps TT: Timberfall Peak (3:25.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1000,3,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps TT: Shatterstone Caverns (2:40.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1500,3,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps TT: Mangrove Marsh (2:10.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1500,3,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps TT: Timberfall Peak (3:10.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1500,3,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps TT: Shatterstone Caverns (2:25.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,2000,3,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps TT: Mangrove Marsh (1:55.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,2000,3,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps TT: Timberfall Peak (2:55.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,2000,3,true)}"
+        },
+        {
+            "name": "500cc 5-Laps TT: Shatterstone Caverns (5:00.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,500,5,false)}"
+        },
+        {
+            "name": "500cc 5-Laps TT: Mangrove Marsh (4:10.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,500,5,false)}"
+        },
+        {
+            "name": "500cc 5-Laps TT: Timberfall Peak (5:50.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,500,5,false)}"
+        },
+        {
+            "name": "1000cc 5-Laps TT: Shatterstone Caverns (4:35.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1000,5,false)}"
+        },
+        {
+            "name": "1000cc 5-Laps TT: Mangrove Marsh (3:45.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1000,5,false)}"
+        },
+        {
+            "name": "1000cc 5-Laps TT: Timberfall Peak (5:25.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1000,5,false)}"
+        },
+        {
+            "name": "1500cc 5-Laps TT: Shatterstone Caverns (4:10.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1500,5,false)}"
+        },
+        {
+            "name": "1500cc 5-Laps TT: Mangrove Marsh (3:20.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1500,5,false)}"
+        },
+        {
+            "name": "1500cc 5-Laps TT: Timberfall Peak (5:00.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1500,5,false)}"
+        },
+        {
+            "name": "2000cc 5-Laps TT: Shatterstone Caverns (3:45.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,2000,5,false)}"
+        },
+        {
+            "name": "2000cc 5-Laps TT: Mangrove Marsh (2:55.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,2000,5,false)}"
+        },
+        {
+            "name": "2000cc 5-Laps TT: Timberfall Peak (4:35.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,2000,5,false)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps TT: Shatterstone Caverns (5:10.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,500,5,true)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps TT: Mangrove Marsh (4:20.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,500,5,true)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps TT: Timberfall Peak (6:00.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,500,5,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps TT: Shatterstone Caverns (4:45.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1000,5,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps TT: Mangrove Marsh (3:55.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1000,5,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps TT: Timberfall Peak (5:35.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1000,5,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps TT: Shatterstone Caverns (4:20.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,1500,5,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps TT: Mangrove Marsh (3:30.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,1500,5,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps TT: Timberfall Peak (5:10.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,1500,5,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps TT: Shatterstone Caverns (3:55.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Shatterstone Caverns Unlocked| AND {areModesAllUnlocked(TT,2000,5,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps TT: Mangrove Marsh (3:05.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Mangrove Marsh Unlocked| AND {areModesAllUnlocked(TT,2000,5,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps TT: Timberfall Peak (4:45.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Timberfall Peak Unlocked| AND {areModesAllUnlocked(TT,2000,5,true)}"
+        },
+        {
+            "name": "500cc Best Lap TT: Foundry Frenzy (1:30.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,500,1,false)}"
+        },
+        {
+            "name": "1000cc Best Lap TT: Foundry Frenzy (1:25.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1000,1,false)}"
+        },
+        {
+            "name": "1500cc Best Lap TT: Foundry Frenzy (1:20.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1500,1,false)}"
+        },
+        {
+            "name": "2000cc Best Lap TT: Foundry Frenzy (1:15.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,2000,1,false)}"
+        },
+        {
+            "name": "500cc Mirrored Best Lap TT: Foundry Frenzy (1:35.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,500,1,true)}"
+        },
+        {
+            "name": "1000cc Mirrored Best Lap TT: Foundry Frenzy (1:30.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1000,1,true)}"
+        },
+        {
+            "name": "1500cc Mirrored Best Lap TT: Foundry Frenzy (1:25.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1500,1,true)}"
+        },
+        {
+            "name": "2000cc Mirrored Best Lap TT: Foundry Frenzy (1:20.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,2000,1,true)}"
+        },
+        {
+            "name": "500cc 3-Laps TT: Foundry Frenzy (4:30.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,500,3,false)}"
+        },
+        {
+            "name": "1000cc 3-Laps TT: Foundry Frenzy (4:15.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1000,3,false)}"
+        },
+        {
+            "name": "1500cc 3-Laps TT: Foundry Frenzy (4:00.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1500,3,false)}"
+        },
+        {
+            "name": "2000cc 3-Laps TT: Foundry Frenzy (3:45.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,2000,3,false)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps TT: Foundry Frenzy (4:40.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,500,3,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps TT: Foundry Frenzy (4:25.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1000,3,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps TT: Foundry Frenzy (4:10.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1500,3,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps TT: Foundry Frenzy (3:55.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,2000,3,true)}"
+        },
+        {
+            "name": "500cc 5-Laps TT: Foundry Frenzy (7:30.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,500,5,false)}"
+        },
+        {
+            "name": "1000cc 5-Laps TT: Foundry Frenzy (7:05.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1000,5,false)}"
+        },
+        {
+            "name": "1500cc 5-Laps TT: Foundry Frenzy (6:40.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1500,5,false)}"
+        },
+        {
+            "name": "2000cc 5-Laps TT: Foundry Frenzy (6:15.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,2000,5,false)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps TT: Foundry Frenzy (7:40.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,500,5,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps TT: Foundry Frenzy (7:15.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1000,5,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps TT: Foundry Frenzy (6:50.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,1500,5,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps TT: Foundry Frenzy (6:25.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(TT,2000,5,true)}"
+        },
+        {
+            "name": "500cc 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,500,3,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,500,3,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,500,3,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,500,3,true,true)}"
+        },
+        {
+            "name": "500cc 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,500,5,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,500,5,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,500,5,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,500,5,true,true)}"
+        },
+        {
+            "name": "1000cc 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,true)}"
+        },
+        {
+            "name": "1000cc 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,true)}"
+        },
+        {
+            "name": "1500cc 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Boost-Only Mode"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,true)}"
+        },
+        {
+            "name": "1500cc 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,true)}"
+        },
+        {
+            "name": "2000cc 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 3-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,true)}"
+        },
+        {
+            "name": "2000cc 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 5-Laps Race: Foundry Frenzy",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,true)}"
+        },
+        {
+            "name": "500cc 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,500,3,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,500,3,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,500,3,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,500,3,true,true)}"
+        },
+        {
+            "name": "500cc 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,500,5,false,false)}"
+        },
+        {
+            "name": "500cc Boosted 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,500,5,false,true)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,500,5,true,false)}"
+        },
+        {
+            "name": "500cc Boosted Mirrored 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,500,5,true,true)}"
+        },
+        {
+            "name": "1000cc 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,true)}"
+        },
+        {
+            "name": "1000cc 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,false)}"
+        },
+        {
+            "name": "1000cc Boosted 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,false)}"
+        },
+        {
+            "name": "1000cc Boosted Mirrored 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,true)}"
+        },
+        {
+            "name": "1500cc 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Boost-Only Mode"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,true)}"
+        },
+        {
+            "name": "1500cc 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,false)}"
+        },
+        {
+            "name": "1500cc Boosted 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,false)}"
+        },
+        {
+            "name": "1500cc Boosted Mirrored 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,true)}"
+        },
+        {
+            "name": "2000cc 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 3-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,true)}"
+        },
+        {
+            "name": "2000cc 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,false)}"
+        },
+        {
+            "name": "2000cc Boosted 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,false)}"
+        },
+        {
+            "name": "2000cc Boosted Mirrored 5-Laps Race: Caldera Crush",
+            "category": [
+                "Race",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Boost-Only Mode",
+                "Combined"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,true)}"
+        },
+        {
+            "name": "500cc Best Lap TT: Caldera Crush (0:30.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,500,1,false)}"
+        },
+        {
+            "name": "1000cc Best Lap TT: Caldera Crush (0:25.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1000,1,false)}"
+        },
+        {
+            "name": "1500cc Best Lap TT: Caldera Crush (0:20.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1500,1,false)}"
+        },
+        {
+            "name": "2000cc Best Lap TT: Caldera Crush (0:15.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,2000,1,false)}"
+        },
+        {
+            "name": "500cc Mirrored Best Lap TT: Caldera Crush (0:40.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,500,1,true)}"
+        },
+        {
+            "name": "1000cc Mirrored Best Lap TT: Caldera Crush (0:35.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1000,1,true)}"
+        },
+        {
+            "name": "1500cc Mirrored Best Lap TT: Caldera Crush (0:30.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1500,1,true)}"
+        },
+        {
+            "name": "2000cc Mirrored Best Lap TT: Caldera Crush (0:25.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "1-Lap",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,2000,1,true)}"
+        },
+        {
+            "name": "500cc 3-Laps TT: Caldera Crush (1:30.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,500,3,false)}"
+        },
+        {
+            "name": "1000cc 3-Laps TT: Caldera Crush (1:15.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1000,3,false)}"
+        },
+        {
+            "name": "1500cc 3-Laps TT: Caldera Crush (1:00.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1500,3,false)}"
+        },
+        {
+            "name": "2000cc 3-Laps TT: Caldera Crush (0:45.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,2000,3,false)}"
+        },
+        {
+            "name": "500cc Mirrored 3-Laps TT: Caldera Crush (1:40.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,500,3,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 3-Laps TT: Caldera Crush (1:25.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1000,3,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 3-Laps TT: Caldera Crush (1:10.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "3-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1500,3,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 3-Laps TT: Caldera Crush (0:55.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "3-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,2000,3,true)}"
+        },
+        {
+            "name": "500cc 5-Laps TT: Caldera Crush (2:30.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,500,5,false)}"
+        },
+        {
+            "name": "1000cc 5-Laps TT: Caldera Crush (2:10.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1000,5,false)}"
+        },
+        {
+            "name": "1500cc 5-Laps TT: Caldera Crush (1:40.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1500,5,false)}"
+        },
+        {
+            "name": "2000cc 5-Laps TT: Caldera Crush (1:15.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,2000,5,false)}"
+        },
+        {
+            "name": "500cc Mirrored 5-Laps TT: Caldera Crush (2:40.000)",
+            "category": [
+                "Time Trial",
+                "500cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,500,5,true)}"
+        },
+        {
+            "name": "1000cc Mirrored 5-Laps TT: Caldera Crush (2:20.000)",
+            "category": [
+                "Time Trial",
+                "1000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1000,5,true)}"
+        },
+        {
+            "name": "1500cc Mirrored 5-Laps TT: Caldera Crush (1:50.000)",
+            "category": [
+                "Time Trial",
+                "1500cc",
+                "5-Laps",
+                "Mirror Mode"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,1500,5,true)}"
+        },
+        {
+            "name": "2000cc Mirrored 5-Laps TT: Caldera Crush (1:25.000)",
+            "category": [
+                "Time Trial",
+                "2000cc",
+                "5-Laps",
+                "Mirror Mode",
+                "Combined Time Trial"
+            ],
+            "requires": "|Caldera Crush Unlocked| AND {areModesAllUnlocked(TT,2000,5,true)}"
+        },
+        {
+            "name": "Tutorial 1: The Basics",
+            "category": [
+                "Campaign"
+            ],
+            "requires": "|Campaign Unlocked|"
+        },
+        {
+            "name": "Tutorial 2: Drifting",
+            "category": [
+                "Campaign"
+            ],
+            "requires": "|Campaign Unlocked|"
+        },
+        {
+            "name": "Tutorial 3: Stunts",
+            "category": [
+                "Campaign"
+            ],
+            "requires": "|Campaign Unlocked|"
+        },
+        {
+            "name": "Beaver Blockade",
+            "category": [
+                "Campaign"
+            ],
+            "requires": "|Campaign Unlocked|"
+        },
+        {
+            "name": "Croc Commotion!",
+            "category": [
+                "Campaign"
+            ],
+            "requires": "|Campaign Unlocked|"
+        },
+        {
+            "name": "Beat all campaign missions",
+            "category": [
+                "Campaign",
+                "Campaign Trophy"
+            ],
+            "place_item": [
+                "Campaign Demo Trophy"
+            ],
+            "requires": "|Campaign Unlocked|"
+        },
+        {
+            "name": "Unlock all characters",
+            "category": [
+                "Character"
+            ],
+            "requires": "|Nyx Unlocked| AND |Buck Unlocked| AND  |JDJ Unlocked| AND |Gell-E Unlocked|"
+        },
+        {
+            "name": "Unlock all vehicles",
+            "category": [
+                "Vehicle"
+            ],
+            "requires": "|Comet Unlocked| AND |Nautilus Unlocked|"
+        }
+    ]
+}

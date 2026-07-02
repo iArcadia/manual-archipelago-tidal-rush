@@ -1,0 +1,89 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+    "data": [
+        {"name": "Shatterstone System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System"], "progression": true},
+        {"name": "Unknown System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System", "Beta Track"], "progression": true},
+        {"name": "Campaign Planetary System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System", "Campaign"], "progression": true},
+
+        {"name": "Shatterstone Caverns Location Map", "category": ["Track Location Map", "Track"], "progression": true},
+        {"name": "Mangrove Marsh Location Map", "category": ["Track Location Map", "Track"], "progression": true},
+        {"name": "Timberfall Peak Location Map", "category": ["Track Location Map", "Track"], "progression": true},
+        {"name": "Foundry Frenzy Location Map", "category": ["Track Location Map", "Track"], "progression": true},
+        {"name": "Caldera Crush Location Map", "category": ["Track Location Map", "Track"], "progression": true},
+
+        {"name": "Race License", "category": ["Mode License", "Starting Mode License", "Race"], "progression": true},
+        {"name": "Grand Prix License", "category": ["Mode License", "Grand Prix"], "progression": true},
+        {"name": "Time Trial License", "category": ["Mode License", "Starting Mode License", "Time Trial"], "progression": true},
+
+        {"name": "500cc Speed License", "category": ["Speed License", "Starting Speed License", "500cc"], "progression": true},
+        {"name": "1000cc Speed License", "category": ["Speed License", "Starting Speed License", "1000cc"], "progression": true},
+        {"name": "1500cc Speed License", "category": ["Speed License", "Starting Speed License", "1500cc"], "progression": true},
+        {"name": "2000cc Speed License", "category": ["Speed License", "Starting Speed License", "2000cc"], "progression": true},
+
+        {"name": "1-Lap Endurance License", "category": ["Endurance License", "1-Lap"], "progression": true},
+        {"name": "3-Laps Endurance License", "category": ["Endurance License", "Starting Endurance License", "3-Laps"], "progression": true},
+        {"name": "5-Laps Endurance License", "category": ["Endurance License", "Starting Endurance License", "5-Laps"], "progression": true},
+
+        {"name": "Mirrored License", "category": ["Misc License", "Mirror Mode"], "progression": true},
+        {"name": "Boosted License", "category": ["Misc License", "Boost-Only Mode"], "progression": true},
+
+        {"name": "Meteor Grand Prix Qualification Ticket", "category": ["Grand Prix Qualification Ticket", "Grand Prix"], "progression": true},
+
+        {"name": "500cc 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","3-Laps"], "progression": true},
+        {"name": "1000cc 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","3-Laps"], "progression": true},
+        {"name": "1500cc 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","3-Laps"], "progression": true},
+        {"name": "2000cc 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","3-Laps"], "progression": true},
+
+        {"name": "500cc 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","5-Laps", "Combined Grand Prix"], "progression": true},
+        {"name": "1000cc 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","5-Laps", "Combined Grand Prix"], "progression": true},
+        {"name": "1500cc 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps", "Combined Grand Prix"], "progression": true},
+        {"name": "2000cc 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps", "Combined Grand Prix"], "progression": true},
+
+        {"name": "500cc Mirrored 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","3-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1000cc Mirrored 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","3-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1500cc Mirrored 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","3-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "2000cc Mirrored 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","3-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
+
+        {"name": "500cc Mirrored 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","5-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1000cc Mirrored 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","5-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1500cc Mirrored 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "2000cc Mirrored 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
+
+        {"name": "500cc Boosted 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","3-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1000cc Boosted 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","3-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1500cc Boosted 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","3-Laps", "Boost-Only Mode"], "progression": true},
+        {"name": "2000cc Boosted 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","3-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+
+        {"name": "500cc Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","5-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1000cc Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","5-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1500cc Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "2000cc Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+
+        {"name": "500cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","3-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1000cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","3-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1500cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","3-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "2000cc Mirrored Boosted 3-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","3-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+
+        {"name": "500cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1000cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "1500cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "2000cc Mirrored Boosted 5-Laps Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+
+        {"name": "Campaign Demo Trophy", "category": ["Trophy", "Campaign", "Campaign Trophy"], "progression": true},
+
+        {"name": "Ruby Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+        {"name": "Sapphire Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+        {"name": "Emerald Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+        {"name": "Topaz Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+        {"name": "Amethyst Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+        {"name": "Aquamarine Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+
+        {"name": "Tiger Plush (Nyx)", "category": ["Character"], "progression": true},
+        {"name": "Rabbit Plush (Buck)", "category": ["Character"], "progression": true},
+        {"name": "Octopus Plush (JDJ)", "category": ["Character"], "progression": true},
+        {"name": "Axolotl Plush (Gell-E)", "category": ["Character"], "progression": true},
+
+        {"name": "Comet Figurine", "category": ["Vehicle"], "progression": true},
+        {"name": "Nautilus Figurine", "category": ["Vehicle"], "progression": true}
+    ]
+}
