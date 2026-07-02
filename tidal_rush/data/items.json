@@ -79,10 +79,10 @@
         {"name": "Amethyst Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
         {"name": "Aquamarine Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
 
-        {"name": "Tiger Plush (Nyx)", "category": ["Character"], "progression": true},
+        {"name": "Cat Plush (Nyx)", "category": ["Character"], "progression": true},
         {"name": "Rabbit Plush (Buck)", "category": ["Character"], "progression": true},
         {"name": "Octopus Plush (JDJ)", "category": ["Character"], "progression": true},
-        {"name": "Axolotl Plush (Gell-E)", "category": ["Character"], "progression": true},
+        {"name": "Blob Plush (Gell-E)", "category": ["Character"], "progression": true},
 
         {"name": "Comet Figurine", "category": ["Vehicle"], "progression": true},
         {"name": "Nautilus Figurine", "category": ["Vehicle"], "progression": true}

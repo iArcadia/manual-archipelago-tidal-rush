@@ -31,10 +31,10 @@
         
         {"name": "Campaign Unlocked", "category": ["Campaign"], "requires": "|Campaign Planetary System Galactic Coordinates|"},
         
-        {"name": "Nyx Unlocked", "category": ["Character"], "requires": "|Tiger Plush (Nyx)|"},
+        {"name": "Nyx Unlocked", "category": ["Character"], "requires": "|Cat Plush (Nyx)|"},
         {"name": "Buck Unlocked", "category": ["Character"], "requires": "|Rabbit Plush (Buck)|"},
         {"name": "JDJ Unlocked", "category": ["Character"], "requires": "|Octopus Plush (JDJ)|"},
-        {"name": "Gell-E Unlocked", "category": ["Character"], "requires": "|Axolotl Plush (Gell-E)|"},
+        {"name": "Gell-E Unlocked", "category": ["Character"], "requires": "|Blob Plush (Gell-E)|"},
         
         {"name": "Comet Unlocked", "category": ["Vehicle"], "requires": "|Comet Figurine|"},
         {"name": "Nautilus Unlocked", "category": ["Vehicle"], "requires": "|Nautilus Figurine|"}
