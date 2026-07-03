@@ -29,46 +29,7 @@
         {"name": "Boosted License", "category": ["Misc License", "Boost-Only Mode"], "progression": true},
 
         {"name": "Meteor Grand Prix Qualification Ticket", "category": ["Grand Prix Qualification Ticket", "Grand Prix"], "progression": true},
-
-        {"name": "500cc 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","3-Laps"], "progression": true},
-        {"name": "1000cc 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","3-Laps"], "progression": true},
-        {"name": "1500cc 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","3-Laps"], "progression": true},
-        {"name": "2000cc 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","3-Laps"], "progression": true},
-
-        {"name": "500cc 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","5-Laps", "Combined Grand Prix"], "progression": true},
-        {"name": "1000cc 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","5-Laps", "Combined Grand Prix"], "progression": true},
-        {"name": "1500cc 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps", "Combined Grand Prix"], "progression": true},
-        {"name": "2000cc 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps", "Combined Grand Prix"], "progression": true},
-
-        {"name": "500cc Mirrored 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","3-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1000cc Mirrored 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","3-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1500cc Mirrored 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","3-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "2000cc Mirrored 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","3-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
-
-        {"name": "500cc Mirrored 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","5-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1000cc Mirrored 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","5-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1500cc Mirrored 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "2000cc Mirrored 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps","Mirror Mode", "Combined Grand Prix"], "progression": true},
-
-        {"name": "500cc Boosted 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","3-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1000cc Boosted 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","3-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1500cc Boosted 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","3-Laps", "Boost-Only Mode"], "progression": true},
-        {"name": "2000cc Boosted 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","3-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-
-        {"name": "500cc Boosted 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","5-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1000cc Boosted 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","5-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1500cc Boosted 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "2000cc Boosted 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-
-        {"name": "500cc Boosted Mirrored 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","3-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1000cc Boosted Mirrored 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","3-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1500cc Boosted Mirrored 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","3-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "2000cc Boosted Mirrored 3L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","3-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-
-        {"name": "500cc Boosted Mirrored 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "500cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1000cc Boosted Mirrored 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1000cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "1500cc Boosted Mirrored 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "1500cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
-        {"name": "2000cc Boosted Mirrored 5L Meteor GP Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix", "2000cc","5-Laps","Mirror Mode", "Boost-Only Mode", "Combined Grand Prix"], "progression": true},
+        {"name": "Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix"], "progression": true},
 
         {"name": "Driving Basics Guide", "category": ["Campaign", "Campaign Reward"], "progression":  true},
         {"name": "Drifting Guide", "category": ["Campaign", "Campaign Reward"], "progression":  true},
