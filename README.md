@@ -93,6 +93,8 @@ Each Time Trial location contains multiple target times based on the selected di
 
 Your goal is to beat the specified target times. Beating a target time also satisfies all slower target times for the same track and settings.
 
+Best lap challenges can also be completed while clearing multi-lap challenges.
+
 All target times are based on manually established best lap times achieved in 1500cc:
 
 |                      | Easy     | Normal   | Hard     | Nightmare |
