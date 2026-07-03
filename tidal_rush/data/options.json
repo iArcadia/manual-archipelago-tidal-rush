@@ -228,6 +228,16 @@
             "default": false,
             "group": "Customization unlocks"
         },
+        "customization_challenges": {
+            "type": "Toggle",
+            "display_name": "Enable customization challenges",
+            "description": [
+                "Adds customization-related challenges.",
+                "At least one customization unlock option must be enabled."
+            ],
+            "default": false,
+            "group": "Customization unlocks"
+        },
         "beta_tracks": {
             "type": "Toggle",
             "display_name": "Enable beta tracks",

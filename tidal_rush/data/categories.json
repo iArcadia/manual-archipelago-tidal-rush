@@ -50,6 +50,7 @@
     "Jeweled Trophy": {"yaml_option": ["jeweled_trophy"]},
 
     "Customization": {},
+    "Customization Challenge": {"yaml_option": ["customization_challenges"]},
     "Character": {"yaml_option": ["characters_unlock"]},
     "Vehicle": {"yaml_option": ["vehicles_unlock"]},
 

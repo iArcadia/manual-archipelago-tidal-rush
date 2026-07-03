@@ -50,6 +50,7 @@
 
 - **Enable Character Unlocks:** Unlocks characters as you progress.
 - **Enable Vehicle Unlocks:** Unlocks vehicles as you progress.
+- **Enable customization challenges:** Adds customization-related challenges. At least one customization unlock option must be enabled.
 
 ### Daily Build
 
