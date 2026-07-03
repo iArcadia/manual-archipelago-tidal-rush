@@ -99,7 +99,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
                 if "Meteor GP (Gold)" in location.name:
                     meteor_gp_trophies += 1
                 
-    item_config["Meteor Grand Prix Trophy"] = meteor_gp_trophies
+    item_config["Meteor GP Trophy"] = meteor_gp_trophies
     
     return item_config
 

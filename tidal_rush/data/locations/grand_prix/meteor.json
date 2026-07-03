@@ -26,7 +26,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,500,3,false,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -89,7 +89,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,500,3,false,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -158,7 +158,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,500,3,true,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -230,7 +230,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,500,3,true,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -299,7 +299,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,500,5,false,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -365,7 +365,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,500,5,false,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -434,7 +434,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,500,5,true,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -506,7 +506,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,500,5,true,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -572,7 +572,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1000,3,false,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -635,7 +635,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1000,3,false,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -704,7 +704,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1000,3,true,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -776,7 +776,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1000,3,true,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -845,7 +845,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1000,5,false,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -911,7 +911,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1000,5,false,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -980,7 +980,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1000,5,true,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1052,7 +1052,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1000,5,true,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1118,7 +1118,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1500,3,false,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1178,7 +1178,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1500,3,false,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1241,7 +1241,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1500,3,true,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1310,7 +1310,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1500,3,true,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1376,7 +1376,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1500,5,false,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1439,7 +1439,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1500,5,false,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1508,7 +1508,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1500,5,true,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1580,7 +1580,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,1500,5,true,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1646,7 +1646,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,2000,3,false,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1709,7 +1709,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,2000,3,false,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1778,7 +1778,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,2000,3,true,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1850,7 +1850,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,2000,3,true,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1919,7 +1919,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,2000,5,false,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -1985,7 +1985,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,2000,5,false,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -2054,7 +2054,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,2000,5,true,false)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {
@@ -2126,7 +2126,7 @@
         ],
         "requires": "{areModesAllUnlocked(Grand Prix,2000,5,true,true)} AND |Meteor Grand Prix Unlocked|",
         "place_item": [
-            "Meteor Grand Prix Trophy"
+            "Meteor GP Trophy"
         ]
     },
     {

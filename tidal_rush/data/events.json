@@ -26,7 +26,7 @@
         {"name": "Boost Buoy Bay Unlocked", "category": ["Track", "Beta Track"], "requires": "|Shatterstone System Unlocked| AND |Boost Buoy Bay Location Map|"},
         {"name": "Caldera Crush Unlocked", "category": ["Track"], "requires": "|Shatterstone System Unlocked| AND |Caldera Crush Location Map|"},
         
-        {"name": "Meteor Grand Prix Unlocked", "category": ["Track"], "requires": "|Meteor Grand Prix Qualification Ticket| AND |Shatterstone Caverns Unlocked| AND |Mangrove Marsh Unlocked| AND |Timberfall Peak Unlocked|"},
+        {"name": "Meteor Grand Prix Unlocked", "category": ["Track"], "requires": "|Meteor GP Qualification Ticket| AND |Shatterstone Caverns Unlocked| AND |Mangrove Marsh Unlocked| AND |Timberfall Peak Unlocked|"},
 
         {"name": "Industrial System Unlocked", "category": ["Track"], "requires": "|Industrial System Galactic Coordinates|"},
         {"name": "Foundry Frenzy Unlocked", "category": ["Track"], "requires": "|Industrial System Unlocked| AND |Foundry Frenzy Location Map|"},
