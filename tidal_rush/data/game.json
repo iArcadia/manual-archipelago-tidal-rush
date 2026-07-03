@@ -13,7 +13,13 @@
 
         {
             "if_previous_item": "Shatterstone System Galactic Coordinates",
-            "items": ["Shatterstone Caverns Location Map", "Mangrove Marsh Location Map", "Timberfall Peak Location Map", "Caldera Crush Location Map"],
+            "items": [
+                "Shatterstone Caverns Location Map",
+                "Mangrove Marsh Location Map",
+                "Timberfall Peak Location Map",
+                "Boost Buoy Bay Location Map",
+                "Caldera Crush Location Map"
+            ],
             "random": 1
         },
 
