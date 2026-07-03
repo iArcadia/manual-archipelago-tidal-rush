@@ -3,7 +3,6 @@
     "data": [
         {"name": "Shatterstone System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System"], "progression": true},
         {"name": "Unknown System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System", "Beta Track"], "progression": true},
-        {"name": "Campaign Planetary System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System", "Campaign"], "progression": true},
 
         {"name": "Shatterstone Caverns Location Map", "category": ["Track Location Map", "Track"], "progression": true},
         {"name": "Mangrove Marsh Location Map", "category": ["Track Location Map", "Track"], "progression": true},
@@ -12,6 +11,7 @@
         {"name": "Caldera Crush Location Map", "category": ["Track Location Map", "Track"], "progression": true},
         {"name": "Boost Buoy Bay Location Map", "category": ["Track Location Map", "Track", "Beta Track"], "progression": true},
 
+        {"name": "Campaign License", "category": ["Mode License", "Starting Mode License", "Campaign"], "progression": true},
         {"name": "Race License", "category": ["Mode License", "Starting Mode License", "Race"], "progression": true},
         {"name": "Grand Prix License", "category": ["Mode License", "Grand Prix"], "progression": true},
         {"name": "Time Trial License", "category": ["Mode License", "Starting Mode License", "Time Trial"], "progression": true},

@@ -1,23 +1,23 @@
 [
-    {"name": "Tutorial 1: The Basics (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Tutorial 1: The Basics (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Tutorial 1: The Basics (3 stars)", "category": ["Campaign"], "place_item": ["Driving Basics Guide"], "requires": "|Campaign Unlocked|"},
+    {"name": "Tutorial 1: The Basics (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Mangrove Marsh Unlocked|"},
+    {"name": "Tutorial 1: The Basics (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Mangrove Marsh Unlocked|"},
+    {"name": "Tutorial 1: The Basics (3 stars)", "category": ["Campaign"], "place_item": ["Driving Basics Guide"], "requires": "|Campaign Unlocked| AND |Mangrove Marsh Unlocked|"},
     
-    {"name": "Tutorial 2: Drifting (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Tutorial 2: Drifting (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Tutorial 2: Drifting (3 stars)", "category": ["Campaign"], "place_item": ["Drifting Guide"], "requires": "|Campaign Unlocked|"},
+    {"name": "Tutorial 2: Drifting (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Shatterstone Caverns Unlocked|"},
+    {"name": "Tutorial 2: Drifting (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Shatterstone Caverns Unlocked|"},
+    {"name": "Tutorial 2: Drifting (3 stars)", "category": ["Campaign"], "place_item": ["Drifting Guide"], "requires": "|Campaign Unlocked| AND |Shatterstone Caverns Unlocked|"},
     
-    {"name": "Tutorial 3: Stunts (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Tutorial 3: Stunts (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Tutorial 3: Stunts (3 stars)", "category": ["Campaign"], "place_item": ["Stunt Driving Guide"], "requires": "|Campaign Unlocked|"},
+    {"name": "Tutorial 3: Stunts (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Mangrove Marsh Unlocked|"},
+    {"name": "Tutorial 3: Stunts (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Mangrove Marsh Unlocked|"},
+    {"name": "Tutorial 3: Stunts (3 stars)", "category": ["Campaign"], "place_item": ["Stunt Driving Guide"], "requires": "|Campaign Unlocked| AND |Mangrove Marsh Unlocked|"},
     
-    {"name": "Beaver Blockade (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Beaver Blockade (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Beaver Blockade (3 stars)", "category": ["Campaign"], "place_item": ["Wooden Shard"], "requires": "|Campaign Unlocked|"},
+    {"name": "Beaver Blockade (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Timberfall Peak Unlocked|"},
+    {"name": "Beaver Blockade (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Timberfall Peak Unlocked|"},
+    {"name": "Beaver Blockade (3 stars)", "category": ["Campaign"], "place_item": ["Wooden Shard"], "requires": "|Campaign Unlocked| AND |Timberfall Peak Unlocked|"},
     
-    {"name": "Croc Commotion! (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Croc Commotion! (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked|"},
-    {"name": "Croc Commotion! (3 stars)", "category": ["Campaign"], "place_item": ["Black Croc Scale"], "requires": "|Campaign Unlocked|"},
+    {"name": "Croc Commotion! (1 star)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Shatterstone Caverns Unlocked|"},
+    {"name": "Croc Commotion! (2 stars)", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Shatterstone Caverns Unlocked|"},
+    {"name": "Croc Commotion! (3 stars)", "category": ["Campaign"], "place_item": ["Black Croc Scale"], "requires": "|Campaign Unlocked| AND |Shatterstone Caverns Unlocked|"},
     
     {"name": "Beat all campaign missions", "category": ["Campaign", "Campaign Trophy"], "place_item": ["Campaign Demo Trophy"], "requires": "|Full Campaign Beaten|"}
 ]
