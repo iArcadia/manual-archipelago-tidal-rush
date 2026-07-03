@@ -10,7 +10,7 @@
     {"name": "Meteor Grand Prix Qualification Ticket", "category": ["Grand Prix Qualification Ticket", "Grand Prix"], "progression": true},
     {"name": "Meteor Grand Prix Trophy", "category": ["Trophy", "Grand Prix Trophy", "Grand Prix"], "progression": true},
     
-    {"name": "Industrial System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System", "Beta Track"], "progression": true},
+    {"name": "Industrial System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System"], "progression": true},
     
     {"name": "Foundry Frenzy Location Map", "category": ["Track Location Map", "Track"], "progression": true}
 ]
