@@ -1,0 +1,756 @@
+[
+    {
+        "name": "500cc 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "500cc",
+            "3-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,3,false,false)}"
+    },
+    {
+        "name": "500cc 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "500cc",
+            "3-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,3,false,false)}"
+    },
+    {
+        "name": "500cc Boosted 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "500cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,3,false,true)}"
+    },
+    {
+        "name": "500cc Boosted 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "500cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,3,false,true)}"
+    },
+    {
+        "name": "500cc Mirrored 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,3,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,3,true,false)}"
+    },
+    {
+        "name": "500cc Boosted Mirrored 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,3,true,true)}"
+    },
+    {
+        "name": "500cc Boosted Mirrored 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,3,true,true)}"
+    },
+    {
+        "name": "500cc 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "500cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,5,false,false)}"
+    },
+    {
+        "name": "500cc 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "500cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,5,false,false)}"
+    },
+    {
+        "name": "500cc Boosted 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,5,false,true)}"
+    },
+    {
+        "name": "500cc Boosted 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,5,false,true)}"
+    },
+    {
+        "name": "500cc Mirrored 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,5,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,5,true,false)}"
+    },
+    {
+        "name": "500cc Boosted Mirrored 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,5,true,true)}"
+    },
+    {
+        "name": "500cc Boosted Mirrored 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,500,5,true,true)}"
+    },
+    {
+        "name": "1000cc 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1000cc",
+            "3-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,false)}"
+    },
+    {
+        "name": "1000cc 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1000cc",
+            "3-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,false)}"
+    },
+    {
+        "name": "1000cc Boosted 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,true)}"
+    },
+    {
+        "name": "1000cc Boosted 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,3,false,true)}"
+    },
+    {
+        "name": "1000cc Mirrored 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,false)}"
+    },
+    {
+        "name": "1000cc Boosted Mirrored 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,true)}"
+    },
+    {
+        "name": "1000cc Boosted Mirrored 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,3,true,true)}"
+    },
+    {
+        "name": "1000cc 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,false)}"
+    },
+    {
+        "name": "1000cc 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,false)}"
+    },
+    {
+        "name": "1000cc Boosted 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,true)}"
+    },
+    {
+        "name": "1000cc Boosted 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,5,false,true)}"
+    },
+    {
+        "name": "1000cc Mirrored 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,false)}"
+    },
+    {
+        "name": "1000cc Boosted Mirrored 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,true)}"
+    },
+    {
+        "name": "1000cc Boosted Mirrored 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1000,5,true,true)}"
+    },
+    {
+        "name": "1500cc 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1500cc",
+            "3-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,false)}"
+    },
+    {
+        "name": "1500cc 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1500cc",
+            "3-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,false)}"
+    },
+    {
+        "name": "1500cc Boosted 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1500cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,true)}"
+    },
+    {
+        "name": "1500cc Boosted 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1500cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,3,false,true)}"
+    },
+    {
+        "name": "1500cc Mirrored 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,false)}"
+    },
+    {
+        "name": "1500cc Boosted Mirrored 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,true)}"
+    },
+    {
+        "name": "1500cc Boosted Mirrored 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,3,true,true)}"
+    },
+    {
+        "name": "1500cc 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1500cc",
+            "5-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,false)}"
+    },
+    {
+        "name": "1500cc 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1500cc",
+            "5-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,false)}"
+    },
+    {
+        "name": "1500cc Boosted 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,true)}"
+    },
+    {
+        "name": "1500cc Boosted 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,5,false,true)}"
+    },
+    {
+        "name": "1500cc Mirrored 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,false)}"
+    },
+    {
+        "name": "1500cc Boosted Mirrored 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,true)}"
+    },
+    {
+        "name": "1500cc Boosted Mirrored 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,1500,5,true,true)}"
+    },
+    {
+        "name": "2000cc 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "2000cc",
+            "3-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,false)}"
+    },
+    {
+        "name": "2000cc 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "2000cc",
+            "3-Laps",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,false)}"
+    },
+    {
+        "name": "2000cc Boosted 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "2000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,true)}"
+    },
+    {
+        "name": "2000cc Boosted 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "2000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,3,false,true)}"
+    },
+    {
+        "name": "2000cc Mirrored 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,false)}"
+    },
+    {
+        "name": "2000cc Boosted Mirrored 3L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,true)}"
+    },
+    {
+        "name": "2000cc Boosted Mirrored 3L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,3,true,true)}"
+    },
+    {
+        "name": "2000cc 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "2000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,false)}"
+    },
+    {
+        "name": "2000cc 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "2000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,false)}"
+    },
+    {
+        "name": "2000cc Boosted 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "2000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,true)}"
+    },
+    {
+        "name": "2000cc Boosted 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "2000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,5,false,true)}"
+    },
+    {
+        "name": "2000cc Mirrored 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,false)}"
+    },
+    {
+        "name": "2000cc Boosted Mirrored 5L Race: Boost Buoy Bay",
+        "category": [
+            "Race",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,true)}"
+    },
+    {
+        "name": "2000cc Boosted Mirrored 5L Race: Boost Buoy Bay (1st)",
+        "category": [
+            "Race",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined",
+            "Beta Track"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Race,2000,5,true,true)}"
+    }
+]

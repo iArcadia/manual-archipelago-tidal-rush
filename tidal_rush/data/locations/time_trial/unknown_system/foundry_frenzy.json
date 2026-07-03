@@ -1,0 +1,247 @@
+[
+    {
+        "name": "500cc BL TT: Foundry Frenzy (1:30.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "1-Laps",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,false,false)}"
+    },
+    {
+        "name": "500cc Mirrored BL TT: Foundry Frenzy (1:35.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,true,false)}"
+    },
+    {
+        "name": "500cc 3L TT: Foundry Frenzy (4:30.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "3-Laps"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,false,false)}"
+    },
+    {
+        "name": "500cc Mirrored 3L TT: Foundry Frenzy (4:45.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,true,false)}"
+    },
+    {
+        "name": "500cc 5L TT: Foundry Frenzy (7:30.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,false,false)}"
+    },
+    {
+        "name": "500cc Mirrored 5L TT: Foundry Frenzy (7:55.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,true,false)}"
+    },
+    {
+        "name": "1000cc BL TT: Foundry Frenzy (1:25.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "1-Laps",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,false,false)}"
+    },
+    {
+        "name": "1000cc Mirrored BL TT: Foundry Frenzy (1:30.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,true,false)}"
+    },
+    {
+        "name": "1000cc 3L TT: Foundry Frenzy (4:15.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "3-Laps"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,false,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 3L TT: Foundry Frenzy (4:30.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,true,false)}"
+    },
+    {
+        "name": "1000cc 5L TT: Foundry Frenzy (7:05.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,false,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 5L TT: Foundry Frenzy (7:30.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,true,false)}"
+    },
+    {
+        "name": "1500cc BL TT: Foundry Frenzy (1:20.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "1-Laps"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,false,false)}"
+    },
+    {
+        "name": "1500cc Mirrored BL TT: Foundry Frenzy (1:25.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,true,false)}"
+    },
+    {
+        "name": "1500cc 3L TT: Foundry Frenzy (4:00.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "3-Laps"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,false,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 3L TT: Foundry Frenzy (4:15.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,true,false)}"
+    },
+    {
+        "name": "1500cc 5L TT: Foundry Frenzy (6:40.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "5-Laps"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,false,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 5L TT: Foundry Frenzy (7:05.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,true,false)}"
+    },
+    {
+        "name": "2000cc BL TT: Foundry Frenzy (1:15.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "1-Laps",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,false,false)}"
+    },
+    {
+        "name": "2000cc Mirrored BL TT: Foundry Frenzy (1:20.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,true,false)}"
+    },
+    {
+        "name": "2000cc 3L TT: Foundry Frenzy (3:45.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "3-Laps"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,false,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 3L TT: Foundry Frenzy (4:00.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,true,false)}"
+    },
+    {
+        "name": "2000cc 5L TT: Foundry Frenzy (6:15.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,false,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 5L TT: Foundry Frenzy (6:40.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "|Foundry Frenzy Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,true,false)}"
+    }
+]

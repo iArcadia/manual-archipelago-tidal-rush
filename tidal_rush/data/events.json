@@ -3,8 +3,8 @@
     
     "data": [
         {"name": "Race Unlocked", "category": ["Race"], "requires": "|Race License|"},
-        {"name": "GP Unlocked", "category": ["Grand Prix"], "requires": "|Grand Prix License|"},
-        {"name": "TT Unlocked", "category": ["Time Trial"], "requires": "|Time Trial License|"},
+        {"name": "Grand Prix Unlocked", "category": ["Grand Prix"], "requires": "|Grand Prix License|"},
+        {"name": "Time Trial Unlocked", "category": ["Time Trial"], "requires": "|Time Trial License|"},
         
         {"name": "500cc Unlocked", "category": ["500cc"], "requires": "|500cc Speed License|"},
         {"name": "1000cc Unlocked", "category": ["1000cc"], "requires": "|1000cc Speed License|"},

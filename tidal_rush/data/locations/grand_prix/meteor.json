@@ -1,0 +1,1133 @@
+[
+    {
+        "name": "500cc 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "500cc 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "500cc 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Boosted 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Boosted 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "500cc Boosted 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "500cc Boosted 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Mirrored 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Mirrored 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "500cc Mirrored 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "500cc Mirrored 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Boosted Mirrored 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Boosted Mirrored 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "500cc Boosted Mirrored 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "500cc Boosted Mirrored 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "500cc 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "500cc 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Boosted 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Boosted 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "500cc Boosted 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "500cc Boosted 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Mirrored 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Mirrored 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "500cc Mirrored 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "500cc Mirrored 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Boosted Mirrored 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "500cc Boosted Mirrored 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "500cc Boosted Mirrored 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "500cc Boosted Mirrored 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1000cc 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1000cc 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Boosted 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Boosted 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1000cc Boosted 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1000cc Boosted 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Mirrored 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Mirrored 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1000cc Mirrored 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1000cc Mirrored 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Boosted Mirrored 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Boosted Mirrored 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1000cc Boosted Mirrored 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1000cc Boosted Mirrored 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1000cc 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1000cc 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Boosted 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Boosted 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1000cc Boosted 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1000cc Boosted 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Mirrored 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Mirrored 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1000cc Mirrored 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1000cc Mirrored 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Boosted Mirrored 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1000cc Boosted Mirrored 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1000cc Boosted Mirrored 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1000cc Boosted Mirrored 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1500cc 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1500cc 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Boosted 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Boost-Only Mode"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Boosted 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Boost-Only Mode"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1500cc Boosted 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1500cc Boosted 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Boost-Only Mode"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Mirrored 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Mirrored 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1500cc Mirrored 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1500cc Mirrored 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Boosted Mirrored 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Boosted Mirrored 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1500cc Boosted Mirrored 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1500cc Boosted Mirrored 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1500cc 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1500cc 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Boosted 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Boosted 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1500cc Boosted 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1500cc Boosted 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Mirrored 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Mirrored 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1500cc Mirrored 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1500cc Mirrored 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Boosted Mirrored 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "1500cc Boosted Mirrored 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "1500cc Boosted Mirrored 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "1500cc Boosted Mirrored 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,1500,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "2000cc 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "2000cc 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Boosted 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Boosted 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "2000cc Boosted 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "2000cc Boosted 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Mirrored 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Mirrored 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "2000cc Mirrored 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "2000cc Mirrored 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Boosted Mirrored 3L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Boosted Mirrored 3L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "2000cc Boosted Mirrored 3L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "2000cc Boosted Mirrored 3L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,3,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "2000cc 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "2000cc 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,false,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Boosted 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Boosted 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "2000cc Boosted 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "2000cc Boosted 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,false,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Mirrored 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Mirrored 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "2000cc Mirrored 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "2000cc Mirrored 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,true,false)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Boosted Mirrored 5L Meteor GP",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    },
+    {
+        "name": "2000cc Boosted Mirrored 5L Meteor GP (1st)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|",
+        "place_item": [
+            "2000cc Boosted Mirrored 5L Meteor GP Trophy"
+        ]
+    },
+    {
+        "name": "2000cc Boosted Mirrored 5L Meteor GP (Perfect)",
+        "category": [
+            "Grand Prix",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Boost-Only Mode",
+            "Combined"
+        ],
+        "requires": "{areModesAllUnlocked(Grand Prix,2000,5,true,true)} AND |Shatterstone System Fully Unlocked| AND |Meteor Grand Prix Qualification Ticket|"
+    }
+]
