@@ -1,0 +1,8 @@
+[
+    {"name": "Ruby Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+    {"name": "Sapphire Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+    {"name": "Emerald Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+    {"name": "Topaz Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+    {"name": "Amethyst Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true},
+    {"name": "Aquamarine Trophy", "category": ["Trophy", "Jeweled Trophy"], "progression": true}
+]

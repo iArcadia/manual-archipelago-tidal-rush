@@ -1,0 +1,8 @@
+[
+    {"name": "Driving Basics Guide", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+    {"name": "Drifting Guide", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+    {"name": "Stunt Driving Guide", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+    {"name": "Wooden Shard", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+    {"name": "Black Croc Scale", "category": ["Campaign", "Campaign Reward"], "progression":  true},
+    {"name": "Campaign Demo Trophy", "category": ["Trophy", "Campaign", "Campaign Trophy"], "progression": true}
+]

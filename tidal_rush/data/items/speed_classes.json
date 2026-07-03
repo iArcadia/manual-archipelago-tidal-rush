@@ -1,0 +1,6 @@
+[
+    {"name": "500cc Speed License", "category": ["Speed License", "Starting Speed License", "500cc"], "progression": true},
+    {"name": "1000cc Speed License", "category": ["Speed License", "Starting Speed License", "1000cc"], "progression": true},
+    {"name": "1500cc Speed License", "category": ["Speed License", "Starting Speed License", "1500cc"], "progression": true},
+    {"name": "2000cc Speed License", "category": ["Speed License", "Starting Speed License", "2000cc"], "progression": true}
+]

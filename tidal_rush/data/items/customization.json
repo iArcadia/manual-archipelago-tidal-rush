@@ -1,0 +1,9 @@
+[
+    {"name": "Cat Plush (Nyx)", "category": ["Customization", "Character"], "progression": true},
+    {"name": "Rabbit Plush (Buck)", "category": ["Customization", "Character"], "progression": true},
+    {"name": "Octopus Plush (JDJ)", "category": ["Customization", "Character"], "progression": true},
+    {"name": "Blob Plush (Gell-E)", "category": ["Customization", "Character"], "progression": true},
+
+    {"name": "Comet Figurine", "category": ["Customization", "Vehicle"], "progression": true},
+    {"name": "Nautilus Figurine", "category": ["Customization", "Vehicle"], "progression": true}
+]

@@ -1,0 +1,9 @@
+[
+    {"name": "Campaign License", "category": ["Mode License", "Starting Mode License", "Campaign"], "progression": true},
+    {"name": "Race License", "category": ["Mode License", "Starting Mode License", "Race"], "progression": true},
+    {"name": "Grand Prix License", "category": ["Mode License", "Grand Prix"], "progression": true},
+    {"name": "Time Trial License", "category": ["Mode License", "Starting Mode License", "Time Trial"], "progression": true},
+
+    {"name": "Mirrored License", "category": ["Misc License", "Mirror Mode"], "progression": true},
+    {"name": "Boosted License", "category": ["Misc License", "Boost-Only Mode"], "progression": true}
+]

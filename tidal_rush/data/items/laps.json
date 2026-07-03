@@ -1,0 +1,5 @@
+[
+    {"name": "1-Lap Endurance License", "category": ["Endurance License", "1-Lap"], "progression": true},
+    {"name": "3-Laps Endurance License", "category": ["Endurance License", "Starting Endurance License", "3-Laps"], "progression": true},
+    {"name": "5-Laps Endurance License", "category": ["Endurance License", "Starting Endurance License", "5-Laps"], "progression": true}
+]
