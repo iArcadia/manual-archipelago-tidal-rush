@@ -1,0 +1,6 @@
+[
+    {"name": "500cc Unlocked", "category": ["500cc"], "requires": "|500cc Speed License|"},
+    {"name": "1000cc Unlocked", "category": ["1000cc"], "requires": "|1000cc Speed License|"},
+    {"name": "1500cc Unlocked", "category": ["1500cc"], "requires": "|1500cc Speed License|"},
+    {"name": "2000cc Unlocked", "category": ["2000cc"], "requires": "|2000cc Speed License|"}
+]

@@ -53,7 +53,7 @@ class ManualFile:
 game_table: dict[str, Any] = ManualFile('game.json', dict).load() #dict
 item_table: list[dict[str, Any]] = convert_to_list(ManualFile('items.json', list, 'items').load(), 'data') #list
 location_table: list[dict[str, Any]] = convert_to_list(ManualFile('locations.json', list, 'locations').load(), 'data') #list
-event_table: list[dict[str, Any]] = convert_to_list(ManualFile('events.json', list).load(), 'data') #list
+event_table: list[dict[str, Any]] = convert_to_list(ManualFile('events.json', list, 'events').load(), 'data') #list
 region_table: dict[str, Any] = ManualFile('regions.json', dict).load() #dict
 category_table: dict[str, Any] = ManualFile('categories.json', dict).load() #dict
 option_table: dict[str, Any] = ManualFile('options.json', dict).load() #dict

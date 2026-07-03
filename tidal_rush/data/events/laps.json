@@ -1,0 +1,5 @@
+[
+    {"name": "1L Unlocked", "category": ["1-Lap"], "requires": "|1-Lap Endurance License|"},
+    {"name": "3L Unlocked", "category": ["3-Laps"], "requires": "|3-Laps Endurance License|"},
+    {"name": "5L Unlocked", "category": ["5-Laps"], "requires": "|5-Laps Endurance License|"}
+]

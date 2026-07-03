@@ -1,0 +1,9 @@
+[
+    {"name": "Campaign Unlocked", "category": ["Campaign"], "requires": "|Campaign License|"},
+    {"name": "Race Unlocked", "category": ["Race"], "requires": "|Race License|"},
+    {"name": "Grand Prix Unlocked", "category": ["Grand Prix"], "requires": "|Grand Prix License|"},
+    {"name": "Time Trial Unlocked", "category": ["Time Trial"], "requires": "|Time Trial License|"},
+
+    {"name": "Mirror Unlocked", "category": ["Mirror Mode"], "requires": "|Mirrored License|"},
+    {"name": "Boost-Only Unlocked", "category": ["Boost-Only Mode"], "requires": "|Boosted License|"}
+]

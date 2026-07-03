@@ -1,0 +1,11 @@
+[
+    {"name": "Nyx Unlocked", "category": ["Character"], "requires": "|Cat Plush (Nyx)|"},
+    {"name": "Buck Unlocked", "category": ["Character"], "requires": "|Rabbit Plush (Buck)|"},
+    {"name": "JDJ Unlocked", "category": ["Character"], "requires": "|Octopus Plush (JDJ)|"},
+    {"name": "Gell-E Unlocked", "category": ["Character"], "requires": "|Blob Plush (Gell-E)|"},
+    {"name": "All Characters Unlocked", "category": ["Character"], "requires": "|Nyx Unlocked| AND |Buck Unlocked| AND |JDJ Unlocked| AND |Gell-E Unlocked|"},
+
+    {"name": "Comet Unlocked", "category": ["Vehicle"], "requires": "|Comet Figurine|"},
+    {"name": "Nautilus Unlocked", "category": ["Vehicle"], "requires": "|Nautilus Figurine|"},
+    {"name": "All Vehicles Unlocked", "category": ["Vehicle"], "requires": "|Comet Unlocked| AND |Nautilus Unlocked|"}
+]
