@@ -13,13 +13,13 @@
 
         {
             "if_previous_item": "Shatterstone System Galactic Coordinates",
-            "items": ["Shatterstone Caverns Location Map", "Mangrove Marsh Location Map", "Timberfall Peak Location Map"],
+            "items": ["Shatterstone Caverns Location Map", "Mangrove Marsh Location Map", "Timberfall Peak Location Map", "Caldera Crush Location Map"],
             "random": 1
         },
 
         {
             "if_previous_item": "Unknown System Galactic Coordinates",
-            "items": ["Foundry Frenzy Location Map", "Caldera Crush Location Map"],
+            "items": ["Foundry Frenzy Location Map"],
             "random": 1
         },
 
