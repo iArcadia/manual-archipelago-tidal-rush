@@ -1,6 +1,22 @@
 {
     "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.options.schema.json",
     "user": {
+        "difficulty": {
+            "type": "Choice",
+            "display_name": "Difficulty",
+            "description": [
+                "Each difficulty will add a new set of locations.",
+                "Notice: it'll only affect TT mode at the moment."
+            ],
+            "default": 1,
+            "values": {
+                "Easy": 0,
+                "Normal": 1,
+                "Hard": 2,
+                "Nightmare": 3
+            },
+            "group": "Difficulty"
+        },
         "grand_prix": {
             "type": "Toggle",
             "display_name": "Enable Grand Prix mode",

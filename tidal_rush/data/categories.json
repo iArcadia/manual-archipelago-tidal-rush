@@ -1,6 +1,11 @@
 {
     "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
 
+    "Easy Difficulty": {"hidden":  true},
+    "Normal Difficulty": {"hidden":  true},
+    "Hard Difficulty": {"hidden":  true},
+    "Nightmare Difficulty": {"hidden":  true},
+    
     "Grand Prix": {"yaml_option": ["grand_prix"]},
     "Planetary System": {"hidden": true},
     "Track": {"hidden": true},

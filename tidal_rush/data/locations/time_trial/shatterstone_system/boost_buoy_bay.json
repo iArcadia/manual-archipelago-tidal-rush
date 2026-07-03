@@ -6,7 +6,44 @@
             "500cc",
             "1-Laps",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,false,false)}"
+    },
+    {
+        "name": "500cc BL TT: Boost Buoy Bay (1:00.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,false,false)}"
+    },
+    {
+        "name": "500cc BL TT: Boost Buoy Bay (0:55.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,false,false)}"
+    },
+    {
+        "name": "500cc BL TT: Boost Buoy Bay (0:52.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,false,false)}"
     },
@@ -18,52 +55,247 @@
             "1-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,true,false)}"
     },
     {
-        "name": "500cc 3L TT: Boost Buoy Bay (3:15.000)",
+        "name": "500cc Mirrored BL TT: Boost Buoy Bay (1:05.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored BL TT: Boost Buoy Bay (1:00.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored BL TT: Boost Buoy Bay (0:57.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,1,true,false)}"
+    },
+    {
+        "name": "500cc 3L TT: Boost Buoy Bay (3:17.000)",
         "category": [
             "Time Trial",
             "500cc",
             "3-Laps",
-            "Beta Track"
+            "Combined",
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,false,false)}"
     },
     {
-        "name": "500cc Mirrored 3L TT: Boost Buoy Bay (3:30.000)",
+        "name": "500cc 3L TT: Boost Buoy Bay (3:02.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,false,false)}"
+    },
+    {
+        "name": "500cc 3L TT: Boost Buoy Bay (2:47.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,false,false)}"
+    },
+    {
+        "name": "500cc 3L TT: Boost Buoy Bay (2:38.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,false,false)}"
+    },
+    {
+        "name": "500cc Mirrored 3L TT: Boost Buoy Bay (3:32.000)",
         "category": [
             "Time Trial",
             "500cc",
             "3-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,true,false)}"
     },
     {
-        "name": "500cc 5L TT: Boost Buoy Bay (5:25.000)",
+        "name": "500cc Mirrored 3L TT: Boost Buoy Bay (3:17.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored 3L TT: Boost Buoy Bay (3:02.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored 3L TT: Boost Buoy Bay (2:53.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,3,true,false)}"
+    },
+    {
+        "name": "500cc 5L TT: Boost Buoy Bay (5:29.000)",
         "category": [
             "Time Trial",
             "500cc",
             "5-Laps",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,false,false)}"
     },
     {
-        "name": "500cc Mirrored 5L TT: Boost Buoy Bay (5:50.000)",
+        "name": "500cc 5L TT: Boost Buoy Bay (5:04.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,false,false)}"
+    },
+    {
+        "name": "500cc 5L TT: Boost Buoy Bay (4:39.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,false,false)}"
+    },
+    {
+        "name": "500cc 5L TT: Boost Buoy Bay (4:24.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,false,false)}"
+    },
+    {
+        "name": "500cc Mirrored 5L TT: Boost Buoy Bay (5:54.000)",
         "category": [
             "Time Trial",
             "500cc",
             "5-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored 5L TT: Boost Buoy Bay (5:29.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored 5L TT: Boost Buoy Bay (5:04.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,true,false)}"
+    },
+    {
+        "name": "500cc Mirrored 5L TT: Boost Buoy Bay (4:49.000)",
+        "category": [
+            "Time Trial",
+            "500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,500,5,true,false)}"
     },
@@ -74,7 +306,44 @@
             "1000cc",
             "1-Laps",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,false,false)}"
+    },
+    {
+        "name": "1000cc BL TT: Boost Buoy Bay (0:55.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,false,false)}"
+    },
+    {
+        "name": "1000cc BL TT: Boost Buoy Bay (0:50.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,false,false)}"
+    },
+    {
+        "name": "1000cc BL TT: Boost Buoy Bay (0:47.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,false,false)}"
     },
@@ -86,52 +355,247 @@
             "1-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,true,false)}"
     },
     {
-        "name": "1000cc 3L TT: Boost Buoy Bay (3:00.000)",
+        "name": "1000cc Mirrored BL TT: Boost Buoy Bay (1:00.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored BL TT: Boost Buoy Bay (0:55.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored BL TT: Boost Buoy Bay (0:52.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,1,true,false)}"
+    },
+    {
+        "name": "1000cc 3L TT: Boost Buoy Bay (3:02.000)",
         "category": [
             "Time Trial",
             "1000cc",
             "3-Laps",
-            "Beta Track"
+            "Combined",
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,false,false)}"
     },
     {
-        "name": "1000cc Mirrored 3L TT: Boost Buoy Bay (3:15.000)",
+        "name": "1000cc 3L TT: Boost Buoy Bay (2:47.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,false,false)}"
+    },
+    {
+        "name": "1000cc 3L TT: Boost Buoy Bay (2:32.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,false,false)}"
+    },
+    {
+        "name": "1000cc 3L TT: Boost Buoy Bay (2:23.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,false,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 3L TT: Boost Buoy Bay (3:17.000)",
         "category": [
             "Time Trial",
             "1000cc",
             "3-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,true,false)}"
     },
     {
-        "name": "1000cc 5L TT: Boost Buoy Bay (5:00.000)",
+        "name": "1000cc Mirrored 3L TT: Boost Buoy Bay (3:02.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 3L TT: Boost Buoy Bay (2:47.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 3L TT: Boost Buoy Bay (2:38.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,3,true,false)}"
+    },
+    {
+        "name": "1000cc 5L TT: Boost Buoy Bay (5:04.000)",
         "category": [
             "Time Trial",
             "1000cc",
             "5-Laps",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,false,false)}"
     },
     {
-        "name": "1000cc Mirrored 5L TT: Boost Buoy Bay (5:25.000)",
+        "name": "1000cc 5L TT: Boost Buoy Bay (4:39.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,false,false)}"
+    },
+    {
+        "name": "1000cc 5L TT: Boost Buoy Bay (4:14.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,false,false)}"
+    },
+    {
+        "name": "1000cc 5L TT: Boost Buoy Bay (3:59.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,false,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 5L TT: Boost Buoy Bay (5:29.000)",
         "category": [
             "Time Trial",
             "1000cc",
             "5-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 5L TT: Boost Buoy Bay (5:04.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 5L TT: Boost Buoy Bay (4:39.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,true,false)}"
+    },
+    {
+        "name": "1000cc Mirrored 5L TT: Boost Buoy Bay (4:24.000)",
+        "category": [
+            "Time Trial",
+            "1000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1000,5,true,false)}"
     },
@@ -141,7 +605,45 @@
             "Time Trial",
             "1500cc",
             "1-Laps",
-            "Beta Track"
+            "Combined",
+            "Beta Track",
+            "Easy Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,false,false)}"
+    },
+    {
+        "name": "1500cc BL TT: Boost Buoy Bay (0:50.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,false,false)}"
+    },
+    {
+        "name": "1500cc BL TT: Boost Buoy Bay (0:45.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,false,false)}"
+    },
+    {
+        "name": "1500cc BL TT: Boost Buoy Bay (0:42.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,false,false)}"
     },
@@ -153,50 +655,243 @@
             "1-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,true,false)}"
     },
     {
-        "name": "1500cc 3L TT: Boost Buoy Bay (2:45.000)",
+        "name": "1500cc Mirrored BL TT: Boost Buoy Bay (0:55.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored BL TT: Boost Buoy Bay (0:50.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored BL TT: Boost Buoy Bay (0:47.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,1,true,false)}"
+    },
+    {
+        "name": "1500cc 3L TT: Boost Buoy Bay (2:47.000)",
         "category": [
             "Time Trial",
             "1500cc",
             "3-Laps",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,false,false)}"
     },
     {
-        "name": "1500cc Mirrored 3L TT: Boost Buoy Bay (3:00.000)",
+        "name": "1500cc 3L TT: Boost Buoy Bay (2:32.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "3-Laps",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,false,false)}"
+    },
+    {
+        "name": "1500cc 3L TT: Boost Buoy Bay (2:17.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "3-Laps",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,false,false)}"
+    },
+    {
+        "name": "1500cc 3L TT: Boost Buoy Bay (2:08.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "3-Laps",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,false,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 3L TT: Boost Buoy Bay (3:02.000)",
         "category": [
             "Time Trial",
             "1500cc",
             "3-Laps",
             "Mirror Mode",
-            "Beta Track"
+            "Combined",
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,true,false)}"
     },
     {
-        "name": "1500cc 5L TT: Boost Buoy Bay (4:35.000)",
+        "name": "1500cc Mirrored 3L TT: Boost Buoy Bay (2:47.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 3L TT: Boost Buoy Bay (2:32.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 3L TT: Boost Buoy Bay (2:23.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,3,true,false)}"
+    },
+    {
+        "name": "1500cc 5L TT: Boost Buoy Bay (4:39.000)",
         "category": [
             "Time Trial",
             "1500cc",
             "5-Laps",
-            "Beta Track"
+            "Combined",
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,false,false)}"
     },
     {
-        "name": "1500cc Mirrored 5L TT: Boost Buoy Bay (5:00.000)",
+        "name": "1500cc 5L TT: Boost Buoy Bay (4:14.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,false,false)}"
+    },
+    {
+        "name": "1500cc 5L TT: Boost Buoy Bay (3:49.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,false,false)}"
+    },
+    {
+        "name": "1500cc 5L TT: Boost Buoy Bay (3:34.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,false,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 5L TT: Boost Buoy Bay (5:04.000)",
         "category": [
             "Time Trial",
             "1500cc",
             "5-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 5L TT: Boost Buoy Bay (4:39.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 5L TT: Boost Buoy Bay (4:14.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,true,false)}"
+    },
+    {
+        "name": "1500cc Mirrored 5L TT: Boost Buoy Bay (3:59.000)",
+        "category": [
+            "Time Trial",
+            "1500cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,1500,5,true,false)}"
     },
@@ -207,7 +902,44 @@
             "2000cc",
             "1-Laps",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,false,false)}"
+    },
+    {
+        "name": "2000cc BL TT: Boost Buoy Bay (0:45.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,false,false)}"
+    },
+    {
+        "name": "2000cc BL TT: Boost Buoy Bay (0:40.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,false,false)}"
+    },
+    {
+        "name": "2000cc BL TT: Boost Buoy Bay (0:37.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "1-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,false,false)}"
     },
@@ -219,52 +951,247 @@
             "1-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,true,false)}"
     },
     {
-        "name": "2000cc 3L TT: Boost Buoy Bay (2:30.000)",
+        "name": "2000cc Mirrored BL TT: Boost Buoy Bay (0:50.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored BL TT: Boost Buoy Bay (0:45.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored BL TT: Boost Buoy Bay (0:42.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "1-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,1,true,false)}"
+    },
+    {
+        "name": "2000cc 3L TT: Boost Buoy Bay (2:32.000)",
         "category": [
             "Time Trial",
             "2000cc",
             "3-Laps",
-            "Beta Track"
+            "Combined",
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,false,false)}"
     },
     {
-        "name": "2000cc Mirrored 3L TT: Boost Buoy Bay (2:45.000)",
+        "name": "2000cc 3L TT: Boost Buoy Bay (2:17.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,false,false)}"
+    },
+    {
+        "name": "2000cc 3L TT: Boost Buoy Bay (2:02.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,false,false)}"
+    },
+    {
+        "name": "2000cc 3L TT: Boost Buoy Bay (1:53.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "3-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,false,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 3L TT: Boost Buoy Bay (2:47.000)",
         "category": [
             "Time Trial",
             "2000cc",
             "3-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,true,false)}"
     },
     {
-        "name": "2000cc 5L TT: Boost Buoy Bay (4:10.000)",
+        "name": "2000cc Mirrored 3L TT: Boost Buoy Bay (2:32.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 3L TT: Boost Buoy Bay (2:17.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 3L TT: Boost Buoy Bay (2:08.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "3-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,3,true,false)}"
+    },
+    {
+        "name": "2000cc 5L TT: Boost Buoy Bay (4:14.000)",
         "category": [
             "Time Trial",
             "2000cc",
             "5-Laps",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,false,false)}"
     },
     {
-        "name": "2000cc Mirrored 5L TT: Boost Buoy Bay (4:35.000)",
+        "name": "2000cc 5L TT: Boost Buoy Bay (3:49.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,false,false)}"
+    },
+    {
+        "name": "2000cc 5L TT: Boost Buoy Bay (3:24.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,false,false)}"
+    },
+    {
+        "name": "2000cc 5L TT: Boost Buoy Bay (3:09.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "5-Laps",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,false,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 5L TT: Boost Buoy Bay (4:39.000)",
         "category": [
             "Time Trial",
             "2000cc",
             "5-Laps",
             "Mirror Mode",
             "Combined",
-            "Beta Track"
+            "Beta Track",
+            "Easy Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 5L TT: Boost Buoy Bay (4:14.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Normal Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 5L TT: Boost Buoy Bay (3:49.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Hard Difficulty"
+        ],
+        "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,true,false)}"
+    },
+    {
+        "name": "2000cc Mirrored 5L TT: Boost Buoy Bay (3:34.000)",
+        "category": [
+            "Time Trial",
+            "2000cc",
+            "5-Laps",
+            "Mirror Mode",
+            "Combined",
+            "Beta Track",
+            "Nightmare Difficulty"
         ],
         "requires": "|Boost Buoy Bay Unlocked| AND {areModesAllUnlocked(Time Trial,2000,5,true,false)}"
     }

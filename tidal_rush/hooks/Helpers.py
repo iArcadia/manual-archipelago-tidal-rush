@@ -6,7 +6,17 @@ import logging
 # Use this if you want to override the default behavior of is_option_enabled
 # Return True to enable the category, False to disable it, or None to use the default behavior
 def before_is_category_enabled(multiworld: MultiWorld, player: int, category_name: str) -> Optional[bool]:
-    from ..Helpers import is_option_enabled
+    from ..Helpers import is_option_enabled, get_option_value
+    
+    # Handle difficulties.
+    difficulty = get_option_value(multiworld, player, "difficulty")
+    
+    if category_name == "Normal Difficulty":
+        return difficulty >= 1
+    if category_name == "Hard Difficulty":
+        return difficulty >= 2
+    if category_name == "Nightmare Difficulty":
+        return difficulty >= 3
 
     # Force at least race mode.
     if category_name == "Race":
