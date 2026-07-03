@@ -91,6 +91,16 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 #       will create 5 items that are the "useful trap" class
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
+    meteor_gp_trophies = 0
+    
+    for region in multiworld.regions:
+        if region.player == player:
+            for location in list(region.locations):
+                if "Meteor GP (Gold)" in location.name:
+                    meteor_gp_trophies += 1
+                
+    item_config["Meteor Grand Prix Trophy"] = meteor_gp_trophies
+    
     return item_config
 
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
