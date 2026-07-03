@@ -5,8 +5,8 @@
             "type": "Choice",
             "display_name": "Difficulty",
             "description": [
-                "Each difficulty will add a new set of locations.",
-                "Notice: it'll only affect TT mode at the moment."
+                "Each enabled difficulty adds a separate set of Time Trial locations.",
+                "Currently, only Time Trial is affected."
             ],
             "default": 1,
             "values": {
@@ -21,8 +21,10 @@
             "type": "Toggle",
             "display_name": "Enable Grand Prix mode",
             "description": [
-                "Enable to add Grand Prix challenges.",
-                "Notice: that will force Race mode option to be enabled."
+                "Adds Grand Prix challenges.",
+                "This option automatically enables Race Mode.",
+                "Grand Prix contains six challenges:",
+                "1, 2, and 3 Stars, plus Bronze (3rd), Silver (2nd), and Gold (1st) trophies."
             ],
             "default": false,
             "group": "Game modes"
@@ -30,42 +32,51 @@
         "race_mode": {
             "type": "Toggle",
             "display_name": "Enable Race mode",
-            "description": "Enable to add Race challenges.",
+            "description": [
+                "Adds Race challenges.",
+                "Each race contains two challenges: Finish and 1st Place."
+            ],
             "default": true,
             "group": "Game modes"
         },
         "time_trial": {
             "type": "Toggle",
             "display_name": "Enable Time Trial mode",
-            "description": "Enable to add Time Trial challenges.",
+            "description": [
+                "Adds Time Trial challenges.",
+                "A separate set of locations is created for each enabled Difficulty."
+            ],
             "default": false,
             "group": "Game modes"
         },
         "campaign": {
             "type": "Toggle",
             "display_name": "Enable Campaign mode",
-            "description": "Enable to add campaign missions.",
+            "description": [
+                "Adds Campaign missions.",
+                "Each mission contains three challenges: 1, 2, and 3 Stars."
+            ],
             "default": false,
             "group": "Game modes"
         },
         "speed_500cc": {
             "type": "Toggle",
             "display_name": "Enable 500cc",
-            "description": "Enable to add 500cc races.",
+            "description": "Adds 500cc challenges.",
             "default": false,
             "group": "Speed classes"
         },
         "speed_1000cc": {
             "type": "Toggle",
             "display_name": "Enable 1000cc",
-            "description": "Enable to add 1000cc races.",
+            "description": "Add 1000cc challenges.",
             "default": false,
             "group": "Speed classes"
         },
         "speed_1500cc": {
             "type": "Toggle",
             "display_name": "Enable 1500cc",
-            "description": "Enable to add 1500cc races.",
+            "description": "Add 1500cc challenges.",
             "default": true,
             "group": "Speed classes"
         },
@@ -73,8 +84,8 @@
             "type": "Toggle",
             "display_name": "Enable 2000cc",
             "description": [
-                "Enable to add 2000cc races.",
-                "You need to play with the daily build."
+                "Add 2000cc challenges.",
+                "This option requires playing the Daily Build version of the game."
             ],
             "default": false,
             "group": "Daily Build"
@@ -82,66 +93,63 @@
         "endurance_1_lap": {
             "type": "Toggle",
             "display_name": "Enable TT Best Lap",
-            "description": "Enable to add best lap Time Trial challenges.",
+            "description": "Adds Best Lap Time Trial challenges.",
             "default": false,
             "group": "Endurance types"
         },
         "endurance_3_laps": {
             "type": "Toggle",
             "display_name": "Enable 3-Laps",
-            "description": "Enable to add 3-laps races.",
+            "description": "Adds 3-lap challenges.",
             "default": true,
             "group": "Endurance types"
         },
         "endurance_5_laps": {
             "type": "Toggle",
             "display_name": "Enable 5-Laps",
-            "description": "Enable to add 5-laps races.",
+            "description": "Adds 5-lap challenges.",
             "default": false,
             "group": "Endurance types"
         },
         "mirror_mode": {
             "type": "Toggle",
             "display_name": "Enable Mirror Mode",
-            "description": "Enable to add mirrored races.",
+            "description": "Adds mirrored versions of applicable challenges.",
             "default": false,
             "group": "Misc. modes"
         },
         "boost_only_mode": {
             "type": "Toggle",
             "display_name": "Enable All Boosts Items Mode",
-            "description": "Enable to add races with only boost items.",
+            "description": "Adds challenges where only boost items can appear.",
             "default": false,
             "group": "Misc. modes"
         },
         "combined_grand_prix": {
             "type": "Toggle",
             "display_name": "Enable Combined Grand Prix",
-            "description": "Enable to add all possible combinations of GP based on enabled modes.",
+            "description": "Adds every possible Grand Prix combination using the enabled modes.",
             "default": false,
             "group": "Mode combinations"
         },
         "combined_race": {
             "type": "Toggle",
             "display_name": "Enable Combined Races",
-            "description": "Enable to add all possible combinations of races based on enabled modes.",
+            "description": "Adds every possible Race combination using the enabled modes.",
             "default": false,
             "group": "Mode combinations"
         },
         "combined_time_trial": {
             "type": "Toggle",
             "display_name": "Enable Combined Time Trial",
-            "description": "Enable to add all possible combinations of TT challenges based on enabled modes.",
+            "description": "Adds every possible Time Trial combination using the enabled modes.",
             "default": false,
             "group": "Mode combinations"
         },
         "grand_prix_trophy": {
             "type": "Toggle",
             "display_name": "Enable Grand Prix Trophies",
-            "description": [
-                "Enable to give a trophy as a reward from completing Grand Prix.",
-                "A specific number of trophies is mandatory for winning."
-            ],
+            "description": "Awards a trophy for completing each Grand Prix.",
             "default": false,
             "group": "Victory conditions"
         },
@@ -149,9 +157,8 @@
             "type": "Toggle",
             "display_name": "Enable Campaign Trophies",
             "description": [
-                "Enable to give a trophy as a reward from completing a planet from the Campaign.",
-                "A specific number of trophies is mandatory for winning.",
-                "Notice: The Campaign should be enabled."
+                "Awards a trophy for completing each Campaign planet.",
+                "Requires Campaign Mode to be enabled."
             ],
             "default": false,
             "group": "Victory conditions"
@@ -159,18 +166,14 @@
         "jeweled_trophy": {
             "type": "Toggle",
             "display_name": "Enable Jeweled Trophies",
-            "description": [
-                "Enable 6 trophies to be distributed randomly across different locations.",
-                "A specific number of trophies is mandatory for winning.",
-                "Warning: You need to enable enough options so all 6 trophies can be placed in locations."
-            ],
+            "description": "Randomly distributes Jeweled Trophies across locations.",
             "default": false,
             "group": "Victory conditions"
         },
         "nb_of_jeweled_trophies": {
             "type": "Range",
             "display_name": "Number of Jeweled Trophies",
-            "description": "Choose how many Jeweled Trophies are generated.",
+            "description": "Sets how many Jeweled Trophies are generated.",
             "range_start": 1,
             "range_end": 6,
             "default": 1,
@@ -180,9 +183,9 @@
             "type": "Range",
             "display_name": "Number of trophies for victory",
             "description": [
-                "Choose how many trophies are required to beat the run.",
-                "Notice: if you set a value greater than the generated trophies,",
-                "then your goal will simply be to earn all of them."
+                "Sets how many trophies are required to complete the seed.",
+                "If this value exceeds the total number of generated trophies,",
+                "your objective becomes collecting all available trophies."
             ],
             "range_start": 1,
             "range_end": 31,
@@ -205,8 +208,8 @@
             "type": "Toggle",
             "display_name": "At least one trophy of each type",
             "description": [
-                "Enable this option if you want to win only after getting at least one of every enabled type of trophies.",
-                "Notice: this option is additive to the previous one."
+                "Requires collecting at least one trophy of every enabled type.",
+                "This requirement is added on top of the total trophy requirement above."
             ],
             "default": false,
             "group": "Victory conditions"
@@ -214,14 +217,14 @@
         "characters_unlock": {
             "type": "Toggle",
             "display_name": "Enable characters unlocks",
-            "description": "Enable to unlock characters throughout your progression.",
+            "description": "Unlocks characters as you progress.",
             "default": false,
             "group": "Customization unlocks"
         },
         "vehicles_unlock": {
             "type": "Toggle",
             "display_name": "Enable vehicles unlocks",
-            "description": "Enable to unlock vehicles throughout your progression.",
+            "description": "Unlocks vehicles as you progress.",
             "default": false,
             "group": "Customization unlocks"
         },
@@ -229,8 +232,8 @@
             "type": "Toggle",
             "display_name": "Enable beta tracks",
             "description": [
-                "Enable to add beta tracks into the track pool.",
-                "You need to play with the daily build."
+                "Includes beta tracks in the track pool.",
+                "This option requires playing the Daily Build version of the game."
             ],
             "default": false,
             "group": "Daily Build"
