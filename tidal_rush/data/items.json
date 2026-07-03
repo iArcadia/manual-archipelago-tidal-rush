@@ -2,7 +2,7 @@
     "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
     "data": [
         {"name": "Shatterstone System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System"], "progression": true},
-        {"name": "Unknown System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System", "Beta Track"], "progression": true},
+        {"name": "Industrial System Galactic Coordinates", "category": ["Planetary System Galactic Coordinates", "Planetary System", "Beta Track"], "progression": true},
 
         {"name": "Shatterstone Caverns Location Map", "category": ["Track Location Map", "Track"], "progression": true},
         {"name": "Mangrove Marsh Location Map", "category": ["Track Location Map", "Track"], "progression": true},

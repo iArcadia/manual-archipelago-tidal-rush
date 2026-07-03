@@ -27,9 +27,8 @@
         {"name": "Caldera Crush Unlocked", "category": ["Track"], "requires": "|Industrial System Unlocked| AND |Caldera Crush Location Map|"},
         {"name": "Shatterstone System Fully Unlocked", "category": ["Track"], "requires": "|Shatterstone Caverns Unlocked| AND |Mangrove Marsh Unlocked| AND |Timberfall Peak Unlocked|"},
 
-        {"name": "Unknown System Unlocked", "category": ["Track"], "requires": "|Unknown System Galactic Coordinates|"},
-        {"name": "Foundry Frenzy Unlocked", "category": ["Track"], "requires": "|Unknown System Unlocked| AND |Foundry Frenzy Location Map|"},
-        {"name": "Caldera Crush Unlocked", "category": ["Track"], "requires": "|Unknown System Unlocked| AND |Caldera Crush Location Map|"},
+        {"name": "Industrial System Unlocked", "category": ["Track"], "requires": "|Industrial System Galactic Coordinates|"},
+        {"name": "Foundry Frenzy Unlocked", "category": ["Track"], "requires": "|Industrial System Unlocked| AND |Foundry Frenzy Location Map|"},
         
         {"name": "Campaign Demo Beaten", "category": ["Campaign"], "requires": "|Campaign Unlocked| AND |Driving Basics Guide| AND |Drifting Guide| AND |Stunt Driving Guide| AND |Wooden Shard| AND |Black Croc Scale|"},
         {"name": "Full Campaign Beaten", "category": ["Campaign"], "requires": "|Campaign Demo Beaten|"},
